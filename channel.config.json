@@ -1,0 +1,14 @@
+{
+  "name": "Dhruv Nenwani",
+  "firstName": "Dhruv",
+  "handle": "@dhruvnenwani",
+  "url": "https://www.youtube.com/@dhruvnenwani",
+  "corrections": [
+    ["\\bcloud (code|routines?|connectors?|api|md)\\b", "Claude $1"],
+    ["\\bsitelyx\\b", "Citelix"],
+    ["\\b(?:week ?one|bitcoin) ?labs\\b", "WeekOneLabs"],
+    ["\\bVapi, Retail\\b", "Vapi, Retell"],
+    ["\\bRetail at 7 cents\\b", "Retell at 7 cents"],
+    ["\\bask pain ai\\b", "Ask plain AI"]
+  ]
+}

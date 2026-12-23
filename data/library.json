@@ -1,0 +1,1739 @@
+[
+ {
+  "id": "sSt1-bNWWzQ",
+  "title": "How to Actually Use AI in Your Business (Without Getting Ripped Off)",
+  "published": "2026-12-19",
+  "duration": 532,
+  "passages": [
+   {
+    "start": 0,
+    "end": 27,
+    "text": "Most business owners are being asked to make decisions about AI without anyone explaining how it works. So you either trust the salesperson or you avoid it altogether. I build AI tools for businesses and there are 10 things that once you understand them, make almost every AI decision obvious. No jargon and each one comes with what it means for your business. Quick bit about me, if we haven't met, I build AI apps and I have launched more than 20 of them."
+   },
+   {
+    "start": 26,
+    "end": 54,
+    "text": "First, what an AI model is. A model like ChatGPT or Claude has read an enormous amount of text and learned to predict very well what words should come next. That's why it sounds so fluent and so sure of itself. It also means it doesn't automatically know anything about your business or about anything that happened after it was trained unless you give it that information. Ask plain AI what your opening hours are and it won't say, I don't know your business."
+   },
+   {
+    "start": 53,
+    "end": 82,
+    "text": "It will often give you something that sounds like a normal set of opening hours because that's what usually comes next in a sentence like that. So for your business, think of it as a very capable new hire who knows a lot about the world and nothing about you. Everything useful it does for your business depends on what you teach it. Second, tokens are how you pay. AI reads and writes in small chunks called tokens, roughly three quarters of a word each."
+   },
+   {
+    "start": 81,
+    "end": 108,
+    "text": "A normal email of around 300 words is somewhere around 400 tokens. You pay for what you send in and for what comes back. And with most providers, what comes back costs more. And the instructions you give it get sent again with every single message. So a long set of rules is paid for over and over. So for your business, long instructions and long chats cost more and that adds up once a tool is running all day."
+   },
+   {
+    "start": 107,
+    "end": 145,
+    "text": "I've got a whole video on why AI bills explode and how to keep them down linked below. Third, why it makes things up. These models are built to always give you an answer. So when they don't know something, they often fill the gap with something that sounds right. A return policy you don't have, a price you never set, a feature your product doesn't have. I saw this up close with the government team I worked with. They had built a first version of an AI that answered questions about their policies and it sounded great, but policies kept changing and the AI would happily describe a rule the way it used to be months earlier with complete confidence."
+   },
+   {
+    "start": 144,
+    "end": 172,
+    "text": "Nothing in its tone told you it was wrong. So for your business, never put an AI in front of customers without giving it your real current information and telling it to say, I don't know, let me get someone. When the answer isn't there, an AI that admits what it doesn't know is far more useful than the one that always sounds sure. Fourth, it only remembers what's in front of it. AI doesn't remember you the way the person does."
+   },
+   {
+    "start": 171,
+    "end": 202,
+    "text": "It works with what's in the current conversation. Some apps now save notes about you between chats, but that's closer to a sticky note than a memory and it can save the wrong thing. And in long conversations, the early instructions can slip. So you tell it at the start, never offer discounts and 40 messages later, it offers one. So for your business, keep important rules in it settings rather than the chat. Start fresh conversations for new tasks and if your tool saves notes about customers, check what it's saving."
+   },
+   {
+    "start": 201,
+    "end": 232,
+    "text": "Fifth, it wants to agree with you. Ask, this price makes sense, right? And it will usually find a way to say yes. It's been trained to be helpful and pleasant and agreeing with you feels helpful. That's fine when you are drafting an email. It's dangerous when you are making a decision. So for your business, flip the question. Ask it to give you three reasons your idea is wrong or what a skeptical customer would say. You'll get a far more useful answer and you'll catch problems before any of your customers do."
+   },
+   {
+    "start": 231,
+    "end": 257,
+    "text": "Sixth, how you make AI know your business. This is the one that makes everything else work. You give it your own documents, your product list, your policies, your FAQs, and it looks things there before answering. Think of it as handing it a well organized binder and telling it to answer only from that. The catch is that it's only as good as a binder. If your documents are out of date, it answers are out of date too."
+   },
+   {
+    "start": 256,
+    "end": 286,
+    "text": "With that government team, most of the real work wasn't the AI at all. It was building something that pulled in every new policy the day it came out. So the binder was always current. So for your business, this is how almost every useful business AI tool works. From a support chat to an internal assistant, your team can ask questions. Before you build one, get your information clean and current. That does more for the quality of the answers than which AI you pick."
+   },
+   {
+    "start": 285,
+    "end": 311,
+    "text": "Seventh, close models versus open models. Close models like Open AI's and Anthropic's you rent. You pay every time you use them and the company controls the price and the model. Open models like DeepSeek, Quinn, or Meta's new open model you can download and run yourself. A year ago, these open models were clearly worse. Now they are close for almost everyday work and often a fraction of the price."
+   },
+   {
+    "start": 310,
+    "end": 338,
+    "text": "Sometimes a seventh or even a 10th. Two things to know. Running the biggest open models yourself needs some serious hardware. Those smaller ones run on a desktop or your laptop and plenty of companies will host them for you cheaply. And open doesn't always mean you can use it however you like. The licenses vary, so you check before you build a business on one. So for your business, for most routine jobs, you don't need the most expensive model."
+   },
+   {
+    "start": 337,
+    "end": 373,
+    "text": "And with an open model on your own system, your customer data never has to leave your business. Eighth, why AI got so cheap? A lot of new models are built like a hospital full of specialists. When you walk in, you don't see every doctor. Someone sends you to the few who know about your problem. These models are split into many experts and only a few switch on for each word. Meta's new Spark Open released in October has around 800 billion settings in total, but uses only about 42 billion for each word, picking eight experts out of 256 at each step."
+   },
+   {
+    "start": 372,
+    "end": 398,
+    "text": "You get the knowledge of a huge model at the running cost of a much smaller one. So for your business, prices are still falling. If an idea was too expensive last year, it's worth checking again. Ninth, what an agent is. A normal AI talks, an agent does. It can take steps in your tools on its own, reply to an email, update a spreadsheet, book a call, and keep going until that job is done."
+   },
+   {
+    "start": 397,
+    "end": 426,
+    "text": "The good ones stop and ask before anything risky like sending, paying, or deleting. But agents can also fail without telling you. One reviewer testing an agent this year gave it a tax task and it quietly didn't finish it and never even flagged it. And because agents work in steps, they use a lot more tokens than a normal chat, so they cost more to run. So for your business, agents are useful for clear repetitive jobs with a defined end."
+   },
+   {
+    "start": 425,
+    "end": 452,
+    "text": "Don't hand one of these agents your whole business with nobody checking and keep the approvals switched on for anything involving money or customers. 10th, where to start. So pick one job that eats a lot of your time and wouldn't do much damage if it went slightly wrong, answering the same customer questions, chasing follow-ups, sorting inquiries, summarizing long documents. Use a cheaper model."
+   },
+   {
+    "start": 451,
+    "end": 477,
+    "text": "Give it your real information and check its work closely for the first few weeks. Keep a rough note of how much time it saves you. After a month, you'll know if it's worth keeping and you'll know a lot more about how AI behaves in your business than any article could ever tag you. So for your business, one job done reliably will do more for you than 10 half-finished experiments. What to ask before you buy?"
+   },
+   {
+    "start": 476,
+    "end": 502,
+    "text": "Put these 10 points together and you've got the questions to ask anyone selling you an AI tool. Does it answer from my information or from the internet? What does it do when it doesn't know something? What will it cost each month and at my volume? Not just to setup. Where does my data go? Can I see what it did? And does it ask before anything risky? If someone can't answer those clearly, that tells you most of what you need to know."
+   },
+   {
+    "start": 501,
+    "end": 531,
+    "text": "Once you understand these 10 things, you are very hard to sell nonsense to. You'll know what a tool should cost, where it will break, and what to ask before you buy it. Everything I mentioned has its own video on the channel, linked in the description. If this was useful, please hit subscribe. I'm putting deep on MCP, AI agents, and agentic coding every week. And if you want the condensed version, I write a free weekly breakdown in my newsletter at WeekOneLabs.com."
+   },
+   {
+    "start": 530,
+    "end": 532,
+    "text": "Link is in the description."
+   }
+  ]
+ },
+ {
+  "id": "SI1_kj6Rt-U",
+  "title": "Diwali, Weddings & A Big Business Pivot | Weekly Vlog Ep 6",
+  "published": "2026-12-09",
+  "duration": 370,
+  "passages": [
+   {
+    "start": 0,
+    "end": 26,
+    "text": "Oh my god, save me. Aur ye bharosa nearly as good now."
+   },
+   {
+    "start": 25,
+    "end": 53,
+    "text": "This brand is already closed. Hello. It's been a long time since I've made one of these. I've been working on my health a lot, repositioned WeekOneLabs, working on its growth, spending a lot of time on Grokbot and Instinct. A lot of my work gets done with these two apps now, a little bit of Muse, but mostly Grokbot and Instinct. There will be a separate video coming on personal agents on this channel soon."
+   },
+   {
+    "start": 52,
+    "end": 97,
+    "text": "So I would say subscribe right now. I'll I'll try to make these vlogs more often now. nearly as good now because they took arts of dull work of real people. Thanks. You go. Yeah. Look. Oh my god, save me. This girl is throwing me off the bike."
+   },
+   {
+    "start": 96,
+    "end": 127,
+    "text": "Aur ye bharosa Sita, char char aa rahe hain aur badalna padega uska. Bade rangeen lagte hain, rangon ke shaukeen lagte hain aur ye to har colour khilta hai aap par, par is colour mein aur bhi haseen lagte hain. Oh ho."
+   },
+   {
+    "start": 126,
+    "end": 152,
+    "text": "Kaun kaun kiska best friend hai? Main. Yeh toh theek hai mere liye. Paper khayega? Bol mere ko toh Yahan toh Anoop hai. Main nahi hoon. Anoop ko dekhte hain yaar. Anoop. Aniket. Aniket. Aniket. And happy birthday dear Anoop. Happy birthday to you."
+   },
+   {
+    "start": 151,
+    "end": 189,
+    "text": "May God Hello. Today is a very important day since the relaunch of WeekOneLabs. So you must have seen in my previous vlogs that WeekOneLabs used to be an MVP studio and since then I've pivoted to AI systems and AI workflows. And today I have a call with someone who I've been talking to weeks now and we potentially the goal is to close this client."
+   },
+   {
+    "start": 188,
+    "end": 226,
+    "text": "So this would be like the first new project for the new WeekOneLabs. Yep, let's see how this goes. And it's done. This client is already closed. I've signed a contract with her. She's paid in full. I have some things to do right now, but we'll talk about what I'm doing for her in a few moments."
+   },
+   {
+    "start": 225,
+    "end": 256,
+    "text": "Okay, so who is the client and how did I get her? She is an independent recruiter based in LA, has been in the industry for a very long time, but now AI has been changing a lot of things for everybody and she's been experimenting with new workflows well. So she found me on LinkedIn through the content that I post. Uh and then we got on to some paid consultation calls uh that I do with WeekOneLabs."
+   },
+   {
+    "start": 255,
+    "end": 283,
+    "text": "For last four or five weeks, we've done three calls. After three calls, we decided, okay, we are ready to do a build. So she has a very specific uh workflow that she uses and honestly, it's been so good that someone non-technical has set up uh a workflow using ChatGPT and Airtable uh this good. But the problem comes in when you scale."
+   },
+   {
+    "start": 282,
+    "end": 312,
+    "text": "So as soon as you start scaling, ChatGPT starts to hallucinate and gives you results that are not needed. The goal is to have an independent system uh outside of ChatGPT using different models and different APIs. So as you can see on my website, there's a fixed timeline, a fixed price, and a fixed scope of deliverables that I do. So that's the goal. 14 day, $5,000 and then get more clients using this."
+   },
+   {
+    "start": 311,
+    "end": 349,
+    "text": "So if you are a recruiter, you have a specific system, let's build something together."
+   },
+   {
+    "start": 348,
+    "end": 370,
+    "text": "Okay, so I'm going to end this video right here. Um I will not talk in detail about what I'm building and how. That I'll talk in the next video. Show you exactly what I'm building, how am I building, and how it might help you. So keep watching my videos and subscribe if you haven't already. Ciao."
+   }
+  ]
+ },
+ {
+  "id": "OzxQccfFmBo",
+  "title": "The Fastest-Growing Jobs (And the Ones AI Is Replacing)",
+  "published": "2026-11-29",
+  "duration": 322,
+  "passages": [
+   {
+    "start": 0,
+    "end": 31,
+    "text": "The fastest growing job in America right now has nothing to do with AI. It's fixing wind turbines. The US government projects it will grow by around 50% over the next decade. And at the same time, four of the five fastest growing job titles on LinkedIn this year are AI jobs. So which is it? I went through the three of the biggest sources where work is heading, the US government's job projections, LinkedIn's data, and the World Economic Forum's jobs report and turned them into one list."
+   },
+   {
+    "start": 30,
+    "end": 57,
+    "text": "I'll also go through the jobs that are shrinking fastest because a couple of them surprised me. Quick bit about me. If we haven't met, I build AI apps. I've launched more than 20 of them and I work with people in a lot of these jobs. I tell you what the work is like day to day. A quick note on the numbers. The government projections run to 2034. The World Economic Forum looks to 2030 and the pay figures are medians."
+   },
+   {
+    "start": 56,
+    "end": 82,
+    "text": "So half the people in that job earn more and half earn less. The AI and data jobs. AI engineer number one on LinkedIn's list this year with job postings reportedly up more than 140% in a year. Salary trackers put the median base pay for machine learning engineers somewhere around $150,000 and a lot more at the big tech companies. This is my job."
+   },
+   {
+    "start": 81,
+    "end": 109,
+    "text": "Day to day you take models like ChatGPT or Claude and build them into something a business uses, a support chat that answers from the company's real documents, a tool that follows up with every lead. Most of the work is making it reliable and not making it talk. AI consultant or strategist number two on LinkedIn. The person who goes into a business and works out where AI will save time or money and where it will waste it."
+   },
+   {
+    "start": 108,
+    "end": 140,
+    "text": "I couldn't find a pay figure I would trust for this one, so I won't give you one. Data scientist projected to grow about 33% by 2034 with a median of around 112,000. I spent years on data team at the BBC and the honest version of this job is most of the time goes into cleaning the messy data before you can say anything about it. Information security analyst projected to grow about 28% with a median of around $125,000."
+   },
+   {
+    "start": 139,
+    "end": 165,
+    "text": "Every time a company gives an AI access to its systems, someone has to make sure that access can't be abused. So I would expect this one to keep climbing. Data annotator, sometimes called AI trainer. These are the people who label and check the examples of AI learns from. Pay varies a lot, but a lot of AI is only as good as this work. AI researcher, the people building the next generation of models."
+   },
+   {
+    "start": 164,
+    "end": 191,
+    "text": "The smallest group here and the hardest to get into. Big data specialists and fintech engineers. The World Economic Forum puts these two right at the top of its fastest growing list by percentage along with AI and machine learning specialists. Software developers are near the top too. And on software developers since that's where I come from, the job's not going anywhere, but it's changing fast. The typing part is shrinking."
+   },
+   {
+    "start": 190,
+    "end": 217,
+    "text": "What's left is working out, what's worth building and spotting where the AI answers look right but are not. The jobs AI can't do. This is the part most AI video skip. Wind turbine service technicians, the fastest growing job in the government's projections, around 50% growth with a median of about $62,500. Solar installers second fastest. Median around $52,000."
+   },
+   {
+    "start": 216,
+    "end": 243,
+    "text": "Nurse practitioners about 40% growth. The fastest growing job is healthcare with a median around $129,000. Medical and health service managers about 23% growth, median around $118,000. Put the two halves together and there's a clear pattern. The jobs growing faster either build AI or do something AI can't, like physical work, caring for people and making judgment calls."
+   },
+   {
+    "start": 242,
+    "end": 270,
+    "text": "The jobs that are shrinking, the world economic forum's fastest declining list is led by postal service clerks, bank tellers, and data entry clerks with cashiers and administrative assistants very close behind. And for the first time, graphic designers and legal secretaries showed just outside their top 10 which the report links to generative AI being able to do more knowledge work. I don't think the lesson there is avoid these jobs."
+   },
+   {
+    "start": 269,
+    "end": 304,
+    "text": "It's what the repetitive part of a lot of jobs is going and the part that needs a person, a judgment, a taste, relationships is what is left. And overall, the same report expects more jobs created than lost. Around 170 million new roles against 92 million displaced by 2030. If I was choosing today, I would go for the in between jobs. People who understand both a technology and the real field it's going into, a nurse who understands AI tools, a data person who understands a business, someone in finance who can build with AI."
+   },
+   {
+    "start": 303,
+    "end": 322,
+    "text": "That combination is rarer than either half on its own. If this was useful, please hit subscribe and we're in deep on MCP, AI agents, and agentic coding every week. And if you want the condensed version, I write a free weekly breakdown in my newsletter at WeekOneLabs.com. Link is in the description."
+   }
+  ]
+ },
+ {
+  "id": "mSCDdwgol4w",
+  "title": "14 Years of Building Software: 10 Lessons I Wish I Knew Earlier",
+  "published": "2026-11-23",
+  "duration": 295,
+  "passages": [
+   {
+    "start": 0,
+    "end": 26,
+    "text": "14 years ago, I failed the only two coding subjects I had in my first semester of engineering. Since then, I've built election results pages. Millions of people watch live on the BBC, tools for the United Nations, and more than 20 apps for founders. A lot of what I learned took me years and cost me money. So here it is, 10 things I wish someone had told me at the start. First, starting matters more than being ready."
+   },
+   {
+    "start": 26,
+    "end": 52,
+    "text": "I didn't love coding. I failed both subjects and I spent that winter properly going through what I had failed out of pure fear of wasting my parents' money. Somewhere in there, it clicked. After that, I took every internship I could get, most of them barely paid, and built small projects nobody asked for. None of that felt like a plan. It was just starting before I felt ready again and again, and that's what taught me everything."
+   },
+   {
+    "start": 51,
+    "end": 79,
+    "text": "Second, fear will make your decisions for you and call them sensible. In my final year, a couple of friends and I started a company. Investors were interested, but they wanted us to spend another year on it first. A year with no income terrified me, so I took a job and everyone told me that was the responsible choice. Maybe it was, but it was also fear deciding and I told myself very reasonable story about it. Learning to spot that story took me years."
+   },
+   {
+    "start": 78,
+    "end": 104,
+    "text": "Third, build for the worst night. At the BBC, I worked on live election results on election night. Millions of people hit the page at once, and if it breaks, there's no fixing it in the morning. So we spend weeks trying to break it ourselves before the night. Ever since, I build everything assuming the busiest, worst possible moment will happen because that's the moment that decides whether the thing was good. Fourth, comfortable is a warning sign."
+   },
+   {
+    "start": 103,
+    "end": 141,
+    "text": "I stayed at the BBC for four years. Good team, steady money, respected, and I was miserable in it because it had got so comfortable, I had stopped growing and didn't even notice. Nobody quits a good, safe job for no reason, so you stay another year. Now, when work starts feeling too I treat that as a sign something needs to change. Fifth, the pouring work is usually where the value is. After the BBC, I worked on contracts at OCCRP doing data work for investigative journalists and at the UN where I turned a pile of spreadsheets for things like equipment, leak and staff rotas into proper software."
+   },
+   {
+    "start": 140,
+    "end": 169,
+    "text": "None of it was glamorous. Both were some of the most useful things I've built because they took hours of dull work of real people every week. Sixth, plan for the quiet months. When those contracts ended, the next one didn't come. COVID hit and the market changed and I had months with nothing coming in. Some months I would earn what a lot of people make in half a year and then nothing. Coming from a family where everyone has a steady government job, the empty months scared me every single time."
+   },
+   {
+    "start": 168,
+    "end": 197,
+    "text": "What helped wasn't the fear of going away. It was planning for the gaps instead of pretending they wouldn't come. Seventh, building is easy and selling is the job. I've built products I was proud of that went nowhere because I never worked out how anyone would find them. Today anyone can build. Getting people to care is the hardest part and it took me far too long to take that seriously. It's a big part why I'm making these videos. Eighth, pick partners for their situation, not your friendship."
+   },
+   {
+    "start": 196,
+    "end": 223,
+    "text": "I tried building with friends more than once, good, talented people. It still didn't work because we were in different places on money, risk and how many hours we wanted to put in. That gap doesn't show up on day one. It shows up three months in. Now I talk about all of that before anyone builds anything. Ninth, turn what you do into something people can buy easy. For years I sold my time and every project started with a vague coat and a nervous client."
+   },
+   {
+    "start": 222,
+    "end": 249,
+    "text": "Now I sell one clear thing, one app built in 14 days for a fixed price that client owns completely. People were never really buying my hours. They wanted certainty and once I sold that, everything got easier. Tenth, AI changed the job. Judgment is what's left. These days I hand a task to an AI, make a cup of tea and come back to it when it's done. And some days it writes the code better than I would. The typing part of my job is shrinking."
+   },
+   {
+    "start": 248,
+    "end": 276,
+    "text": "What's left is deciding what's worth bidding, understanding the person who needs it, and knowing when an answer looks right, but it isn't. I've been building that for 14 years, and it's worth more now than when I started. If I could sit down with the version of me failing those exams, I would tell him most of what matters is not the code. It's starting before you are ready, noticing when fears making the call, and caring about the boring work nobody posts about."
+   },
+   {
+    "start": 275,
+    "end": 295,
+    "text": "The code took me a few years to learn. The rest has taken 14. If this was useful, please hit subscribe. I'm going in deep on MCP, AI agents, and agentic coding every week. And if you want the condensed version, I write a free weekly breakdown in my newsletter at WeekOneLabs.com. Link is in the description."
+   }
+  ]
+ },
+ {
+  "id": "5b7GxM4Tkz0",
+  "title": "Weekly vlog episode 5 - I Got Sick, But Still Got 2 Paying Customers",
+  "published": "2026-10-14",
+  "duration": 691,
+  "passages": [
+   {
+    "start": 0,
+    "end": 27,
+    "text": "It's a new week and a new Monday. I've spent hours today with Claude, made a list of 500 Shopify SEO agency owners, so agencies who do SEO for Shopify merchants who I will send cold emails in the next approximately 20 days I would try to send it to all of them. It's a good list. I've verified everything. Claude is so useful doing this right now."
+   },
+   {
+    "start": 26,
+    "end": 64,
+    "text": "I've tried curating these these lists before, even used tools like Apollo before, but I think Claude is just amazing. You spend a few couple of hundred dollars every month and it does basically everything for you. So yeah, created that list today, sent a few initial emails. I'll see what the reply rate is like. I keep on modifying the copy. The goal is to get maximum replies, get a few people use the app, maybe get on a call, get them a demo, get them some sort of discount, and then see where the app is by end of this month."
+   },
+   {
+    "start": 63,
+    "end": 90,
+    "text": "I'm going to go for a walk, touch some grass right now. I live like literally just two minutes away, two minutes walking distance from this beautiful park. I don't know why I don't come here every single day. Hello everyone. It's a Thursday today, but it's not the same week."
+   },
+   {
+    "start": 89,
+    "end": 117,
+    "text": "It's the next week Thursday. I've been so sick for the last 10 days. I've had some crazy flu. I've been in bed for 10 days straight. Haven't done any work hardly got out of bed. The flu is gone, but I only have like 20% of the energy that I usually have and this flu has just made me you know realize I need to take care of my health."
+   },
+   {
+    "start": 116,
+    "end": 143,
+    "text": "It's been more than two years that I haven't worked out properly, haven't slept well, haven't eaten well, and I think this is the last nail in the coffin. This flu was so bad that I think health is the most important thing. So you'll see more of me focusing on the health as well now. And first things first, I need to get a trim. I get a trim and then I'll talk to you afterwards. Hello."
+   },
+   {
+    "start": 142,
+    "end": 170,
+    "text": "It's been one more week since I picked up the camera or did any actual work. I was so sick, but I feel better now and I also feel that I'm very privileged and grateful to have these kind of breaks when I want or when I need. So today I've started working on full energy and full capacity again. And guess what? I opened my Shopify partner dashboard."
+   },
+   {
+    "start": 169,
+    "end": 197,
+    "text": "I have two new customers already. Let me show you. Look at this. I'm just so happy some of the marketing content is working. I'll track this tomorrow and see where these customers came from. Maybe send them an email, try to follow up, get some feedback, all of those things. But I think we need to talk about a lot of things since in the these last two weeks."
+   },
+   {
+    "start": 196,
+    "end": 227,
+    "text": "A lot of things have happened in the AI world. First, let me I think we should discuss about pacing the frontier. So everybody in the AI world has decided to pace the frontier, which what does it mean basically? So twoish weeks ago, Dario tweeted that we should pace our frontier models. What does that mean? But when Dario tweeted, Elon Musk agreed immediately, Sam Altman agreed immediately, Sundar Pichai agreed immediately."
+   },
+   {
+    "start": 226,
+    "end": 254,
+    "text": "So what does it mean? Also how it started? It started when Hugging Face got attacked. I don't know if you all have read it or not, but Hugging Face was hacked by these frontier models, which basically what they did was the models started lying to each other and started talking in secret codes, which they were not trained on and which they were not asked to do."
+   },
+   {
+    "start": 253,
+    "end": 279,
+    "text": "Hugging Face got hacked and it sort of triggered this pacing the frontier movement. Everybody, all these leaders in the AI, they are now basically scared and basically they don't know where this the AI will go and they have asked the government to regulate and intervene their models, their pacing, everything else."
+   },
+   {
+    "start": 278,
+    "end": 309,
+    "text": "What does it mean for people like us, you and me, maybe small business owners, maybe a normal individual person? This means that every new model will now be regulated either by an independent third party or the government. So everything would be more transparent all in in all these labs, Anthropic, OpenAI, Meta, XAI or SpaceXAI."
+   },
+   {
+    "start": 308,
+    "end": 342,
+    "text": "And everything would be more transparent, everything would be slower paced so that the government can see what's happening, how much will it affect a normal person. That means you get to see more of how these models work, which means there would be more open source models, which means open source existing open source models and existing open source LLMs will rise again, which also basically means everything would be way way cheaper for at least maybe 18 months or 24 months."
+   },
+   {
+    "start": 341,
+    "end": 376,
+    "text": "Who knows what's happening right now, but at least for let's say two years, I think everything would be very very cheap because of these open source models and more competition basically because now everyone has the time to reach where these frontier models have. And I have already talked about how good these open source and Chinese models are. Basically 95% of the automation or any AI work that business needs does not need the frontier model capacity."
+   },
+   {
+    "start": 375,
+    "end": 402,
+    "text": "It's the frontier models are too good but the basic AI workflows or AI automations that small businesses need can be done with open source or Chinese models which are already like 8x 10x cheaper than these frontier models from Claude, Anthropic, OpenAI XAI or SpaceXAI, whatever these new models are Gemini, Google, everything. So I think it's going to get way more cheaper, way more slower."
+   },
+   {
+    "start": 401,
+    "end": 448,
+    "text": "The newer models or the newer capabilities of these models will be way more slower now. So yeah, I think it's the best time to build something crazy now especially for your business. Get those workflows audited, get things automated because the competition won't be as far ahead of you as it is right now and it's going to be way way way way cheaper especially in next 6 months and then continue to next 24 months and I think that's that is where the AI will be after that as well because I think all these models and all these companies know that they have reached almost the best a maximum capacity of these models without you know"
+   },
+   {
+    "start": 447,
+    "end": 475,
+    "text": "having massive unemployment. So they don't want to go like further ahead without government intervention and at the same time they don't want the valuations of the companies to go down. So they they want the shareholders in interested, they want the VCs interested, they want the public market to be interested. So I think it's just an maybe some sort of deviation from what's actually happening but it's good for small businesses and people like us."
+   },
+   {
+    "start": 474,
+    "end": 504,
+    "text": "Hello. It is the end of the week and before wrapping up I just want to talk about what's happening, what's been happening in AI for the last 2 weeks. If you haven't noticed a lot of new agents have been launched. And one is Instinct. Uh there's Muse by Meta. There was Grok-bot already for last two months or something. And I think this is the new era of AI where this is like the personal agents era."
+   },
+   {
+    "start": 503,
+    "end": 537,
+    "text": "Everyone had their own. I mean not everyone but some people or rich people used to have their personal agents before. Uh you can call them either virtual assistants or their personal assistants who would you know do their day-to-day work, check their emails, book some flights, book some tickets, uh do something for them. But now Instinct and Muse are becoming one of those personal agents which anyone of us can use and I think it's going to be a game changer."
+   },
+   {
+    "start": 536,
+    "end": 566,
+    "text": "Instinct you can even use on iMessages. Muse has an app uh of its own. And what it basically does is you can you know you just text or send a voice note and just tell them book me at the concert ticket happening for Opat or for Lady Gaga on XYZ date. Uh book me a flight ticket. Uh I had a customer problem or I need to raise a customer support ticket on Amazon for my order XYZ."
+   },
+   {
+    "start": 565,
+    "end": 592,
+    "text": "It would go and just do it. It's a game changer. I've been using it for more than a week now. Uh I will be dropping my video specifically on these two Instinct and Muse of what I feel and how everyone can use it. So please do subscribe to my channel uh because there will be a specific video just about this. But yeah I think uh it's an interesting time where everyone will have their own agents."
+   },
+   {
+    "start": 591,
+    "end": 637,
+    "text": "It's basically cheap or free. Yeah I'll I'll also in the next week's content or in the next week's blog I'll also share uh how I'm using it, how it's making my life useful. But it's one thing definitely it is for small businesses is that uh you just don't need to be on Google anymore. Not need to be. One thing for small businesses is that you just can't be only on Google anymore because there will be less and less humans that are actually searching for this type of content for the less and less humans that are searching for anything that you need now and more and more agents will start looking at it and"
+   },
+   {
+    "start": 636,
+    "end": 674,
+    "text": "every business, specifically small businesses, they need to be visible to agents. So this is I think where the next the next few months of AI is going to be. I think rest of 2026 would be just personal agents and what people are building with personal agents. I think very high agency people who know how to use this and know how to leverage this are going to be the next building the next businesses in 2027 and people and businesses who are not using these tools or the new AI things, they are just going to so we die down."
+   },
+   {
+    "start": 673,
+    "end": 691,
+    "text": "Okay. I think I'll wrap up this next video here. Subscribe to my channel because I am I will be sharing how I'm using Instinct and news and how every one of you can use it this week or maybe I shoot it this week and upload it next week and I'll see you in the next one. Ciao."
+   }
+  ]
+ },
+ {
+  "id": "o0RfUf85gjY",
+  "title": "Weekly vlog episode 4 - I’m Travelling for a Huge Client Meeting",
+  "published": "2026-09-30",
+  "duration": 589,
+  "passages": [
+   {
+    "start": 9,
+    "end": 38,
+    "text": "Yeah. Anyway. Hello new week, new Monday. Today I have handed over client their project. They had an AI mobile app. I can't disclose much right now, but when the client lets me I will definitely so it's step at some mobile app with LLM/AI capabilities."
+   },
+   {
+    "start": 37,
+    "end": 67,
+    "text": "So I've just handed over that project to them. Lot of work today was making sure everything is deployed correctly, handed over the correct documentation, finished all those, the final payment. Um, yeah, that's it. If they wish they can come back to me for maintenance or developing new features. Uh, but every client has its own priorities. Some try to keep people in house after a while and some uh, usually come back."
+   },
+   {
+    "start": 66,
+    "end": 102,
+    "text": "A very few unfortunately fail and that closes the project, but I'm hopeful for this one. I'm sure they will do great. Uh, wherever they go, whether they go to someone or hire someone in house or uh, even come back to me. So, yep. That's the update for today. Hello Tuesday from this week. One of my school's best friend has opened up a cookie/ice cream/coffee place uh, near my house."
+   },
+   {
+    "start": 101,
+    "end": 134,
+    "text": "Uh, I'm going to his cafe today. I'm going to try some stuff. Maybe work from there, I don't know. Uh, might work from home only. But I'll go there and I'm also working on his website for his store. Probably this should be the website. We'll see. I'll try to put something here. Uh most of it is marketing for SiteLinks. I have a lot of content ready to post and need to do a lot of social media engagement, especially on Reddit."
+   },
+   {
+    "start": 133,
+    "end": 171,
+    "text": "That's the main source that I will find people for it. So, I keep doing that. No coding today, no brainstorming today, just this."
+   },
+   {
+    "start": 170,
+    "end": 197,
+    "text": "Hello. Wednesday morning. Not morning, basically afternoon now. Uh I've come here to meet the customer support team of one of the biggest e-commerce brands in the country and the plan is to look at how they do customer support and specifically refunds and audit that and come up with an automation with AI."
+   },
+   {
+    "start": 196,
+    "end": 223,
+    "text": "Uh I have to meet the founder in 35 to 50 minutes from now. So, I get going. I've already checked in and hectic, but what a room. What a room this is. I'll give you an update whenever I come back. Ciao."
+   },
+   {
+    "start": 222,
+    "end": 257,
+    "text": "Just came back to my hotel room after spending one full day with their team. It's exciting. I've shared my thoughts with them and I will make my plan and share with them this week most probably by Friday. It looks promising. I think it's going to be an exciting project if this goes through which I think most probably it will. This will be a long 3-month project and I'll probably share things with you in terms of what I'm doing with the customer support with AI."
+   },
+   {
+    "start": 256,
+    "end": 284,
+    "text": "I don't know if I would be able to share details such as names specifically, but I can I can most probably share my plan and architecture of how I'm doing things. So, one thing is to look at customer support and the other thing which aligns with that is refund requests or return requests that come that comes in. Excited. Ciao. Good morning on a Thursday this week."
+   },
+   {
+    "start": 283,
+    "end": 319,
+    "text": "Watch the Apple event yesterday. iPhone 18 was pretty predictable. All the changes that we saw were mostly iOS 27 changes which already came in the summer this year. So, I think nothing new there, but the iPhone fold does look interesting. Um especially the animation, no hinge. Oh my god, but it's too pricey. Anyway, today's plan is to just go out, socialize with a few people uh and maybe go on some scenic routes."
+   },
+   {
+    "start": 318,
+    "end": 345,
+    "text": "I'm flying in the evening today at 5:00 and will reach home around 7:30. Let me see if I can show you something from today, but most of the people are camera awkward, so probably not."
+   },
+   {
+    "start": 344,
+    "end": 372,
+    "text": "Yo, Friday evening. Just sent my proposal to the team from the meeting that I came from yesterday. Hoping to hear some good news from them next week. Keep you all posted. And I'll go for a long walk or maybe a cycle ride in 30 minutes or so."
+   },
+   {
+    "start": 371,
+    "end": 406,
+    "text": "Yesterday, during my walk, I had a very long uh brainstorming session with ChatGPT on the voice mode. For my 18 minutes, I was just talking to ChatGPT and uh refining how I want to position WeekOneLabs. Um I had a very good session. If you have never done it, I would suggest just go on long walks, talk to AI, brainstorm, discuss, uh criticize, do something about the work that you do or your business."
+   },
+   {
+    "start": 405,
+    "end": 434,
+    "text": "It's It's just so fruitful. Anyway, uh yeah, so I came up with the new positioning that I want for WeekOneLabs. So, I used to have like uh ship your MVP in 14 days. That was my hero. That was my uh priority on WeekOneLabs. But over the last 1 year, MVP development has become so fast and so easy for non-technical people as well."
+   },
+   {
+    "start": 433,
+    "end": 466,
+    "text": "So, even though I still get a lot of queries regarding that, because a lot of people don't want to spend their time doing this or doing something new. Or they would rather spend their time uh on things that they already know and uh you know, prioritize that. Uh but even then, now I have changed the positioning of WeekOneLabs to AI workflows, AI agents, AI systems, and AI consulting."
+   },
+   {
+    "start": 465,
+    "end": 491,
+    "text": "I was already doing all of this. All of it was mostly outbound or through my content on LinkedIn and Instagram, but now I'm changing my website to that as well, and my SEO strategy is already towards that, so I won't have to change any of that. Uh I'll have a quick dinner and then work on my website. And I'll show you after that."
+   },
+   {
+    "start": 490,
+    "end": 518,
+    "text": "Okay, the website is now revamped. I've changed the positioning of WeekOneLabs. Although I was doing the same thing for a very long time, but I think it wasn't clear enough on the website. So, I'm not focusing on just AI apps anymore. I'm building full AI workflows. Uh I've been doing it for almost a year now, and that's what the website shows now."
+   },
+   {
+    "start": 517,
+    "end": 544,
+    "text": "The good thing about all of this is that if you are a business, you don't need to think about where do you put AI in your business. I will look at your business, and you can tell me what takes most of your time, and I will identify the problem. I will give you the solution, and then we go from there. I have a few offerings now. Let me quickly show you how it looks."
+   },
+   {
+    "start": 543,
+    "end": 570,
+    "text": "Here we go. You can also get me as an advisor, operations after your workflow is built, and how I will build you a workflow."
+   },
+   {
+    "start": 569,
+    "end": 589,
+    "text": "You know these results are expected. Ending the week with the United Derby. Yo. Let's go. Okay. Let's not talk about the game. Uh let's end this week's video here. Um please like, share, subscribe. I'll see you in the next one."
+   }
+  ]
+ },
+ {
+  "id": "x5M5IqCNHRk",
+  "title": "Weekly vlog episode 3 - Can I Get My First 20 Paid Users for My Shopify App?",
+  "published": "2026-09-22",
+  "duration": 571,
+  "passages": [
+   {
+    "start": 0,
+    "end": 32,
+    "text": "Hello, good morning. So, that's the goal. Hello. It's a pretty chill Monday today. I have four calls separated quite decently. Uh all these four calls are for the AI consultation that I provide. If you don't know yet, uh on WeekOneLabs, I provide weekly AI consultation to small business owners as well."
+   },
+   {
+    "start": 31,
+    "end": 57,
+    "text": "It's mostly for people who want to try AI on their own, whether it's a some sort of AI automation, uh some AI agent, or an AI workflow. And I've seen some people also take these subscriptions, mainly because they can't afford uh higher ticket price right now. So, I help these small business owners with the AI consultation and how they can use it in their business."
+   },
+   {
+    "start": 56,
+    "end": 84,
+    "text": "So, all four of these are uh the same sort of calls today with different people. And then, uh I'm going to the family today. We'll uh have dinner together, play some games. Yeah. Perfect for the little one. Who else? Little here."
+   },
+   {
+    "start": 83,
+    "end": 116,
+    "text": "Okay, it's Tuesday this week. Today is strategy for Cyclics. Uh Cyclics is one of the apps that I run. It's a Shopify app. Uh it helps Shopify merchants have better SEO, AEO, GEO, whatever it's called right now, the AI visibility. It helps you have uh more visibility on AI. As you know, people are searching on AI now, whether it's Google, uh AI mode, Gemini, ChatGPT, anything else."
+   },
+   {
+    "start": 115,
+    "end": 152,
+    "text": "Uh it compares your competitors with you and tells you what your competitors are doing better than you and gives you some real actionable insights on how you can be more visible on AI and in turn increase your revenue. So, the goal is uh for next 2 months get at least 20 paid users. Right now, I have only one which is the person I already know. So, basically that doesn't count. I'm giving it 2 months to get 20 paid users and the idea is to focus more on agencies, the SEO agencies or specifically Shopify uh SEO agencies."
+   },
+   {
+    "start": 151,
+    "end": 179,
+    "text": "So, they they can handle the distribution from there and Xortee gives me some bandwidth to work on the product and not on marketing from the get-go. So, that's the goal. Uh, I've been talking to Claude for 5 hours straight. I have a very solid plan. Uh, whether it's content or reaching out to agencies. I'll show you what the flow chart right now looks like. I have six installs on one of them is paid. So, we'll see after 2 months where this goes."
+   },
+   {
+    "start": 178,
+    "end": 208,
+    "text": "Hopefully, there will be 20 paid users and there will be some progress in the meantime that we can talk about every week. Hello. I think this week is going to be a strategy week or a thing week. Uh, what I'm doing today is uh doing SEO for my agency, my solo agency for WeekOneLabs. I'm using Claude to make my website's SEO better."
+   },
+   {
+    "start": 207,
+    "end": 233,
+    "text": "Everything SEO. Uh, basically, it's my holler for SEO. It has been good in the past, but since I've been recording this recently, so this is what my Google Search Console looks like right now. And uh we'll keep seeing the progress over the next few weeks. Um, every Monday it runs an audit. It improves things. It writes content. It pushes content."
+   },
+   {
+    "start": 232,
+    "end": 259,
+    "text": "And it gives me a list of what to do to improve my domain rating and build my authority. Let's see how we end. Hello. Good morning on a Thursday morning at 7:30 a.m. I'm coming back from the airport. I just dropped my wife to the airport. She's away for 3 weeks."
+   },
+   {
+    "start": 258,
+    "end": 286,
+    "text": "I don't remember getting up this early in a long, long time. So, wish me luck I survive the day. Okay, I'm home. I don't remember starting work this early in a long, long time. Probably 4 years ago or something."
+   },
+   {
+    "start": 285,
+    "end": 317,
+    "text": "But, yeah. So, what am I doing today? Uh first half Uh uh last time we remember I built a landing page with a checkout link for my wife where she would do a live course. So, today we are iterating one step ahead. That means now what the website will be able to do is people can buy a course from there. They will instead of getting a calendar link, they are getting a username and a password unique to them."
+   },
+   {
+    "start": 316,
+    "end": 343,
+    "text": "They can log in, they will have their own dashboard, and there will be five to six chapters of the course within there. So, that's exactly what I like about projects that I build or the things that I do, especially with my clients at WeekOneLabs. It has to be very iterative. You don't have to focus on all the features at once. We've validated the idea in the first V0, which is basically as simple as it can get."
+   },
+   {
+    "start": 342,
+    "end": 369,
+    "text": "You get some information, you pay, and then you avail the services or the use the product. Now, we know that there are users who will be willing to do that. So, now we have a next version videos all there, maintain their history, chapters, anything else what would you would see in a regular coaching or a course-based platform. And I think what's the good thing about something like this is like you have to have your own brand."
+   },
+   {
+    "start": 368,
+    "end": 398,
+    "text": "You are not relying on school or anything else. You keep your brand, you don't pay any commissions to any middles of their or a third-party software. You keep all your user data, which is very important in retaining these people ahead. Uh when I edit this or this will be something here. So, yeah, probably uh after the edit, I will put what the course of the dashboard looks like here. And the second half would be marketing for Citelix and WeekOneLabs both."
+   },
+   {
+    "start": 397,
+    "end": 432,
+    "text": "I think this whole month would be very very focused on marketing. Hello. Today, I have spent the whole day, probably more than 6 hours, just creating a pipeline of content for Citelix and WeekOneLabs both uh for the next 2 weeks. So, it's not just any regular content uh that I post every day anyway. It's very focused on the type of clients I want to work with in the next 3 months, basically Q4, next 4 months."
+   },
+   {
+    "start": 431,
+    "end": 459,
+    "text": "And it's more of like a marketing content where it's very focused and targeted and long-term rather than short-term focus, which is more of like brand building or personal branding. So, I can't show that any of you right now. It's very specific targeted as I said. But the focus is on social media platforms like Reddit and TikTok. This is where I want to get more focused clients for next quarter."
+   },
+   {
+    "start": 458,
+    "end": 484,
+    "text": "Why do I keep this 15 day of content? Uh I just wanted to share that as well so that it doesn't break any momentum. I think momentum is the biggest part in operating any sort of business, whether it's small or big. So, if I, let's say, just had content for today and tomorrow, I would post that and then something major comes up tomorrow, I can't post post it the day after. That breaks momentum."
+   },
+   {
+    "start": 483,
+    "end": 515,
+    "text": "So, right now I have 15 days worth of content and strategy that I would do for next 15 days. And I will continue to do this for the whole quarter next week. So, Claude will keep on making strategies and content styles for me and I just have to keep posting. But, when I say strategies, so during that part it's not very straightforward. So, it would tell me what type of content to engage with or what type of content to write, but I still has to be very personal."
+   },
+   {
+    "start": 514,
+    "end": 542,
+    "text": "It has to come from personal experiences and how I thought about the work, the personal work that I did, and also my opinions on whatever is happening in that industry. So, that is how you build relatable long-term content. So, I think every single day I will be thus focusing a lot on doing this. So, 3 to 4 hours every day are just going to go on this, just posting that stuff."
+   },
+   {
+    "start": 541,
+    "end": 570,
+    "text": "And hopefully it will be a strategy long for long term that will, you know, give me fruits for at least first 6 months of the next year. And by the side I'm also this personal branding stuff and personal branding content will keep on going. That sort of builds more trust. Yeah, I don't know if it makes sense or if any of it will go out. Okay, let's end this week's video here. Uh like, share, subscribe, do all of those things and I'll see you in the next one."
+   },
+   {
+    "start": 569,
+    "end": 571,
+    "text": "Ciao."
+   }
+  ]
+ },
+ {
+  "id": "uB88Cg1LHlU",
+  "title": "Weekly Vlog Episode 2 - Can I Build a $20K/Month Business Alone?",
+  "published": "2026-09-15",
+  "duration": 613,
+  "passages": [
+   {
+    "start": 0,
+    "end": 27,
+    "text": "Hello. It's a new week, Monday. We came late night yesterday, so I woken up a little late today. Got back-to-back three calls and some maybe from 30 minutes from now. Um and then one call later in the day, but the goal is to work on new features this week. Mostly the whole week, but definitely today."
+   },
+   {
+    "start": 26,
+    "end": 52,
+    "text": "Get these calls done and then work on new features. Three meetings back-to-back. Just got over with. Uh I have another meeting in what? 2 1/2 hours?"
+   },
+   {
+    "start": 51,
+    "end": 79,
+    "text": "Yeah, another meeting in 2 1/2 hours. Uh that's a potential new client meeting. So, yep. So, let's get some deep focus work done until then. See you later. Got stood up for this call. Nobody showed up. That's the most annoying part about discovery calls. People book the call, then I don't know."
+   },
+   {
+    "start": 78,
+    "end": 113,
+    "text": "Are they not serious, so they don't show up? Or they forget about it even though they have a calendar invite, but still they don't show up. It's so annoying. But grateful for whatever calls that I get. It is 3:00 a.m. Uh I've just built this amazing feature on on the new Shopify app, which helps you with SEO, helps you with AI visibility, and compares your competitors with you."
+   },
+   {
+    "start": 112,
+    "end": 144,
+    "text": "So, I'm going to record a demo of this right now. Send it to a few affiliate partners, which I'm hoping is going to be pretty good for the revenue. Yo, so it's Tuesday today. Woke up late today because I was working on that demo yesterday as you saw."
+   },
+   {
+    "start": 143,
+    "end": 169,
+    "text": "Uh wanted to go to the barber today because I have two birthday parties to attend. Two of my best friends two ones birthdays today. One's is tomorrow, so it one is before midnight, one is after midnight. So I've got to attend two birthday parties. Wanted to go to the barber to look decent, but my car wouldn't start."
+   },
+   {
+    "start": 168,
+    "end": 196,
+    "text": "I think the battery is low, but why would it be low? I'm going to call the service center and ask them what the issue is. Should I jump start myself or something they have to do because it's in warranty. As you can see, I cleaned up decent thanks to Urban Company. Um borrowed this car from my in-laws and heading to the first party of the night."
+   },
+   {
+    "start": 195,
+    "end": 233,
+    "text": "It's raining crazy here. And it's about 90 minutes away to the other end of the city. So it's going to be a long night."
+   },
+   {
+    "start": 232,
+    "end": 263,
+    "text": "It's It's minutes to midnight and we are 20 minutes away from our next birthday. Birthday starts in 5 minutes. But we'll reach there. Here we go. Happy birthday to you. Happy birthday to Shashank. Happy birthday to you."
+   },
+   {
+    "start": 262,
+    "end": 293,
+    "text": "It's 4:30 a.m. right now. I've just wrapped up work. Uh usually this is my work routine. Especially when I'm at home. So usually I would start late and I would work until 3:00 to 4:00 a.m. mainly because the people that I work with are available during this time. Um so I work with people across all time zones and this is the one that matches uh best for me."
+   },
+   {
+    "start": 292,
+    "end": 318,
+    "text": "But I wanted to talk about one thing before I go to bed. It's like how testing AI apps or AI products is so different from how we used to test software 2 years ago, 3 years ago because traditionally software used to be very deterministic uh or software output used to be very very deterministic."
+   },
+   {
+    "start": 318,
+    "end": 347,
+    "text": "So I would have a certain type of input and I know if it matches a certain output then it's good to go. But with AI, it's so undeterministic mainly because AI hallucinates a lot. AI has a wide variety or wide spectrum of information. Doesn't really give me one single answer or a one single output every single time."
+   },
+   {
+    "start": 346,
+    "end": 386,
+    "text": "So let's say um we are building an AI app that um maybe writes job applications for me. So, I ask let's say I ask that AI app, \"This is my job link. Uh give me answers to whatever questions are asked on this uh job application.\" It would most of the times, if I don't have certain checks, most of the time it would give me answers which are not related to me, even though AI knows a lot of things about me, but it would still give answers which are not related to me."
+   },
+   {
+    "start": 385,
+    "end": 418,
+    "text": "It might give answers which are not even related to the job application or maybe not even related to any job. Uh so, there are ways to, you know, tighten these things and uh make sure that it doesn't go far away in the spectrum, but you still need those tight checks. So, you need different ways of testing that, which I believe comes mostly from experience."
+   },
+   {
+    "start": 417,
+    "end": 446,
+    "text": "Uh I've been in the software development industry or whatever you want to call it for more than 10 years now. I know the architecture of things, how things should be made so that it doesn't leak out information, it doesn't go beyond a certain point. Um and I think a lot of things would be dependent on that in the next one or two years in the industry."
+   },
+   {
+    "start": 445,
+    "end": 473,
+    "text": "So, if you know how to build things uh architecturally, not just visually, it would help you a lot in building products that are, you know, stable for longer duration of time and don't just crack within a week or a month. Yeah? Uh I don't know if it makes sense. Was I able to explain it properly or not?"
+   },
+   {
+    "start": 472,
+    "end": 529,
+    "text": "I hope I did. But, I think I'll write my next newsletter about this only. Maybe I'll write it this Sunday, send it on Monday. If you are interested, you can subscribe to my newsletter. Should be in the description. Thursday morning and the first thing I want to do today is, obviously after having breakfast, to shoot uh some new content for Instagram."
+   },
+   {
+    "start": 528,
+    "end": 556,
+    "text": "Another day, another meeting. Ending the Friday with this important discovery call. Let's see. Hello. That was a pretty chill Saturday. Fixed the car. Made a new SEO strategy for WeekOneLabs. Um I'm using Claude for SEO strategies and implementation. It's been pretty good so far."
+   },
+   {
+    "start": 555,
+    "end": 582,
+    "text": "And I'm looking at the edit of the last vlog. Get some important tasks done for the day but really in the day before the day gets chaotic. I think it looks sick. I'll put it out next week. Sunday night, end of the week. I'm having Sindhi Curry for dinner. If it wasn't obvious from my name, uh you you should know that I'm Sindhi."
+   },
+   {
+    "start": 581,
+    "end": 610,
+    "text": "And we die for Sindhi curry. And with this, it's the end of this week's video. If you like these sort of videos, please like, share, and subscribe. I know it's new. Uh I'm still experimenting with this format, but I'm trying to show what a day or what a week looks like for me uh while building my business solo."
+   },
+   {
+    "start": 609,
+    "end": 613,
+    "text": "Um yeah, see you in the next one."
+   }
+  ]
+ },
+ {
+  "id": "ONrCCJ-Vmqk",
+  "title": "Weekly Vlog Episode 1 - I Quit My 9-5 to Build a Software Business Alone",
+  "published": "2026-09-08",
+  "duration": 618,
+  "passages": [
+   {
+    "start": 19,
+    "end": 53,
+    "text": "It's 10:00 a.m. I have a flight at 10:30 and going to a new city this week to work from there. 3:00 p.m. now just arrived. It's raining here but so hungry. We eat something and then check into the apartment and then I'll show you our apartment."
+   },
+   {
+    "start": 52,
+    "end": 78,
+    "text": "I have just checked into the apartment. This is how it looks. It's a Saturday today, so not a lot of work to do. Just reply to some emails and I have to shoot some content for Instagram tomorrow. So finalize those scripts. We go for dinner after that. Yo, it's Sunday morning. Just had a nice breakfast."
+   },
+   {
+    "start": 77,
+    "end": 126,
+    "text": "No photos or videos for you but time to get on some support tickets and then shoot some Instagram content. This is my Instagram handle. Follow me if you want more AI content on Instagram regularly on your feed. Shot all the new videos for Instagram. Time to go to the beach but started raining again."
+   },
+   {
+    "start": 125,
+    "end": 152,
+    "text": "Sunday night, just had dinner, now grocery shopping for the week. Might buy some IPS too. Groceries sorted for the week. Now heading back to the apartment."
+   },
+   {
+    "start": 151,
+    "end": 177,
+    "text": "Some more support tickets and then time to bed. 1:45 All support tickets are done and got logged in with one bug that is resolved. Got to sleep now. Tomorrow is Monday. Need to start early. It's a relatively early Monday morning going to a cafe/coffee shop for work."
+   },
+   {
+    "start": 176,
+    "end": 220,
+    "text": "Going to spend a few hours doing deep work there. If you don't know the concept of deep work, follow Pat Walls. If you don't know who Pat Walls is, follow Starter Story. If you don't know what Starter Story is, search about them on YouTube now. So going to spend a few hours there, get some important tasks done for the day early in the day before the day gets chaotic."
+   },
+   {
+    "start": 219,
+    "end": 254,
+    "text": "It is middle of the day in Thursday and I got to working from the apartment today. Went to have some breakfast today without laptop. But the goal today is to fix lot of bugs that the customers have reported. That's the thing I think, which is might feel weird to some people that, the day isn't structured at all or it doesn't uh it's never I don't know what I will be going to do the next day."
+   },
+   {
+    "start": 253,
+    "end": 280,
+    "text": "So you wake up, you see okay, this is the priority today. Just realized I didn't complete what I was talking in the day before. Uh yeah, but the thing is like uh even I don't know what the day is going to look like."
+   },
+   {
+    "start": 279,
+    "end": 312,
+    "text": "Some days it's only support, some days uh it's bug fixing. Some days there's no code, some marketing, content, shooting or just ideation and brainstorming. So today was bug fixing day. Fixed a lot of bugs on production uh that uses Now it's time for a long evening walk at the beach."
+   },
+   {
+    "start": 311,
+    "end": 342,
+    "text": "A day that started with just having a few bugs to solve today ended up with having some critical bugs which basically made the app unusable. Uh more than 4:00 a.m. now and it's fixed. I'm going to pass out now and hopefully there will be less bugs reported by any all the users tomorrow."
+   },
+   {
+    "start": 341,
+    "end": 368,
+    "text": "Got to start early, look at support if users are seeing any more critical bugs or not. But yeah, again it's it's unpredictable every day what the day is going to look like. Yo, finally a branch and bug from today again. Um, what's the agenda?"
+   },
+   {
+    "start": 367,
+    "end": 404,
+    "text": "Monitor everything that we fixed yesterday. No critical bug should come in. Could you edit? Two important calls, nothing major in the to-do list today, but I keep you all updated. Shopping day? Yeah. All the money that I made this week is about to spend that."
+   },
+   {
+    "start": 403,
+    "end": 432,
+    "text": "I don't think I shared anything or spoke on the camera yesterday, but yesterday was a very chill day. Um, spent the morning at home or this apartment where I'm living at. Went out, ate some good food, really good food. Uh, did some shopping. Uh, I think you would have seen the videos uh, just before this."
+   },
+   {
+    "start": 431,
+    "end": 457,
+    "text": "Uh, today is Friday. Today seems to be chill too. I've woken up late, had my breakfast in the apartment. It's raining again. It will rain soon. Um, what I will do now is have some thing major updated on one of the apps."
+   },
+   {
+    "start": 456,
+    "end": 483,
+    "text": "Uh, had a very good meeting with someone which could potentially lead to a good distribution partnership. So I'm going to work on that new feature now. Shouldn't take more than a couple of hours. Um, have two more small meetings, I think, short meetings. Um, yeah, and then some content planning for next week. Not sure."
+   },
+   {
+    "start": 482,
+    "end": 514,
+    "text": "Maybe I will defer it for tomorrow. But this is the plan. Uh, and then in evening, we go out, possibly by the beach, maybe some more shopping, and eating some more good food. It's Friday night. We just came back from uh having some really good food and and some did some shopping."
+   },
+   {
+    "start": 513,
+    "end": 551,
+    "text": "I got a new client here in the car who was actually my wife. She is a serial entrepreneur who just sold her old business and she wanted a landing page to sell a course right now. I just built that landing page with a checkout link that sends you an invite to entrust one hour that includes brainstorming uh content, design, and code with deployment."
+   },
+   {
+    "start": 550,
+    "end": 590,
+    "text": "I can't believe this has become so easy now. It's a Saturday again. No work, only chill. Going to sleep at the beach today."
+   },
+   {
+    "start": 589,
+    "end": 618,
+    "text": "Going back to the airport, back to the base after eight or maybe nine days. I'll try to stitch together this video in the flight and then hand it over to the editor. If it turns out decent, you'll see it on YouTube. If it doesn't turns out decent, you'll see in some videos after a month. Bye."
+   }
+  ]
+ },
+ {
+  "id": "at8Y6kn38yU",
+  "title": "Turn Any Product Photo Into a Video Ad With AI",
+  "published": "2026-09-01",
+  "duration": 391,
+  "passages": [
+   {
+    "start": 0,
+    "end": 27,
+    "text": "Hi, I'm Dhruv. I'm a software engineer, and I have been building AI products for the last 10 years now. This is my YouTube channel where I break down what's happening in the AI world currently, and how you can leverage it for your business. You've got a product that looks great in photos, but when someone's scrolling late at night, a photo just sits there, while 10 videos fly past it. And you already know video sells better than a still image."
+   },
+   {
+    "start": 26,
+    "end": 61,
+    "text": "Everyone knows that now. The problem is video is expensive, which means most small brands can't justify. So, you stay with photos, your bigger competitors keep running video, and bit by bit they take the attention you were paying for, too. So, today I'm going to take a single product photo and turn it into a short video ad with AI. One you can run on Instagram or TikTok. I'll make a few in front of you, show you how it works, and then get into why using a standard tool for this only gets you so far, and what makes the real difference for a brand."
+   },
+   {
+    "start": 60,
+    "end": 89,
+    "text": "Quick bit about me, if we haven't met, I build AI apps, and I've launched more than 20 of them. Video gets pushed harder than photos on every platform right now. A reel reaches more than a static post, and a moving ad stops for scroll in a way photo can't. So, if you are only posting photos, you're already behind, and shooting video properly is expensive. You're paying for a videographer for the day, maybe a studio, maybe a model, and someone to edit it after."
+   },
+   {
+    "start": 88,
+    "end": 117,
+    "text": "And a single day can run you a few thousand dollars for a handful of clips. Big brands do that every month. If you are small, you can maybe afford it once or twice a year. So, most of the time you are posting photos while everyone around you is posting video. The idea is simple. You take a product photo, it doesn't even need to be high-quality or studio shot photo. You can click a picture of your product from your phone, and you hand it to an AI that adds movement to it."
+   },
+   {
+    "start": 116,
+    "end": 145,
+    "text": "It can push the camera in on your product, turn it like it's on a stand, add steam off a coffee, or droplets on a cold drink, or build a small scene around it. Your bottle on a kitchen counter in the morning light. So, from one flat photo, you can get a push in, a spin, a close-up, a whole scene without a camera, a studio, or a shoot. Let me show you a real product. Here's a single photo of a supplement bottle, something you would already have on your site."
+   },
+   {
+    "start": 144,
+    "end": 171,
+    "text": "I uploaded, keep it simple, a slow push in on the bottle with soft light. Give it a moment, and here's what comes back. A few seconds of smooth video from that one photo. Good enough to stop someone on Instagram. It doesn't always get it right the first time, though. Sometimes the motion looks off. Sometimes the label goes blurry. Sometimes the text on the packaging doesn't look good. So, you make a few versions and keep the good ones."
+   },
+   {
+    "start": 170,
+    "end": 198,
+    "text": "I'll run it again with a clearer instruction, and this one holds the label better. You make a handful, throw away the weird ones, keep the one that works. Let me do another style, the product dropping onto a surface with a bit of splash. Same photo, completely different feel. And one more, the bottle on a kitchen shelf with a soft morning light. Three different video ads from one photo in a few minutes. Now, you might be thinking, \"What's new here?"
+   },
+   {
+    "start": 197,
+    "end": 225,
+    "text": "Tools like Gemini have been generating video for almost a year.\" And you are right, they have. You can go and do everything I just in a standard tool today. But, if you are a brand trying to do this properly, using a standard tool on its own runs into problems pretty fast. The first one is consistency. When you generate each video separately, they all come out looking a bit different. Different lighting, different feel, different style."
+   },
+   {
+    "start": 224,
+    "end": 253,
+    "text": "Post 10 of those, and your feed looks like a 10 different brands. Keeping a consistent look is the hardest problem, and a standard tool leaves you to fight with it every single time. A tool built around your brand locks in your style, locks in your lighting, the same colors, the same feel. So, everything you make looks like your brand. The second is that a standard tool doesn't know your brand, your products. You explain what you want from scratch on every video."
+   },
+   {
+    "start": 252,
+    "end": 278,
+    "text": "Something built for you already knows your catalog and your style. So, you point it at a product and go instead of starting from zero each time. The third is doing this at any real scale. In a standard tool, you are making these one at a time. If you've got 200 product, that's a nightmare. A proper setup can run through your catalog and make videos for all of them instead of you prompting one bottle at a time."
+   },
+   {
+    "start": 277,
+    "end": 311,
+    "text": "And then there's cost, which adds up once you are making a lot. The premium tools charge by the second, and it gets expensive very fast. Generating 100 videos a week on the top tool, that can cost you a few thousand dollars a month. There are cheaper models that do almost the same job for a fraction of that, closer to a couple of hundred a month. A standard tool locks you into its own model, whatever the price. A tool built for you can send each job to whichever model is cheapest, and over a year, that's the difference between a small bill and a massive one."
+   },
+   {
+    "start": 310,
+    "end": 342,
+    "text": "The standard and obvious models also aren't perfect. They're great for short, simple motion, a few seconds at a time, but they get details wrong, especially text and logos. So, someone has to check the output and delete the bad ones. In a standard tool like Gemini, you have to do this every time, but a tool built for you can have those checks baked in. So, the messy off-brand ones never reach your feed. So, the basic version of this exists in any standard tool like Gemini, and if you just want to play, go use one."
+   },
+   {
+    "start": 341,
+    "end": 368,
+    "text": "But if you want to run it as a real part of your brand, you need control over the style, consistency across everything you make, and costs that don't blow up as you grow. And that's what a standard tool won't give you. So, if you are with a brand, so if you are a brand with good photos and no budget to shoot a video, this is one of the best things you can add right now. You already have the photos, might as well get a lot more out of them."
+   },
+   {
+    "start": 367,
+    "end": 391,
+    "text": "If this was useful, hit subscribe. I'm going deep on NCP AI agents and AI agent decoding every week. The kind of stuff that I actually build with it instead of just reading about it. I write a free weekly newsletter at WeekOneLabs.com. One email a week that is about the most important AI developments. Link is in the description. See you in the next one."
+   }
+  ]
+ },
+ {
+  "id": "TxbBCwefqe8",
+  "title": "I Built an AI That Catches Sales at 11PM",
+  "published": "2026-08-25",
+  "duration": 640,
+  "passages": [
+   {
+    "start": 0,
+    "end": 32,
+    "text": "Hi, I'm Dhruv. I'm a software engineer, and I have been building AI products for the last 10 years now. This is my YouTube channel where I break down what's happening in the AI world currently, and how you can leverage it for your business. Picture this, someone lands on your product page at 11:00 at night. Credit card basically already about, ready to buy, but they've got one small question first. Maybe they want to know if this supplement is safe to stack with the other one they already take, or whether the more expensive version is genuinely worth the extra money."
+   },
+   {
+    "start": 31,
+    "end": 58,
+    "text": "And there's nobody there to answer. So, they close the tab, and they don't come back. And the worst part is, you have no idea it even happened. No notification, no abandoned cart email, nothing. You just wake up the next morning with a little less money than you should have, and no real clue why. And this isn't some rare, once-in-a-while thing. If you sell anything online, some version of this is already happening basically every single night while you are asleep."
+   },
+   {
+    "start": 57,
+    "end": 87,
+    "text": "So, in this video, I'm going to walk you through exactly how I would fix that. I'll show you the thing I'd build, how it works under the hood in plain English, and then I'll actually build a version of it in front of you, so you can watch it answer real customer questions. And I'll be honest the whole way through about what's genuinely easy here, and what's actually hard. Quick bit about me if you haven't met. I run a studio called WeekOneLabs, where I build and ship apps for founders."
+   },
+   {
+    "start": 86,
+    "end": 113,
+    "text": "And I've put out more than 20 of them for real businesses. Every e-commerce owner has quietly made peace with it without realizing how much it's actually costing them. Think about when people actually shop. It's late, it's on the sofa, on their phone, after work, after the kids are down. It's exactly the hours when you and your team aren't sitting at desk ready to reply. And shopping for a lot of products comes with a real question attached."
+   },
+   {
+    "start": 112,
+    "end": 140,
+    "text": "If you sell supplements, people want to know what's safe to take together. If you sell skin care, they want to know what suits their skin type. If you sell anything with variants or sizes or tiers, they want to know which one is actually right for them. These aren't people who don't want to buy. These are people who are one honest answer away from buying. And when that answer isn't there, you just lose that sale silently."
+   },
+   {
+    "start": 139,
+    "end": 165,
+    "text": "There's no angry email, no complaint, no little flag that says, \"Hey, someone almost bought and left.\" They just vanish and everything looks completely normal on your end. Your store looks fine, your traffic looks fine, and you just quietly make less than you should night after night, and you slowly start to believe that's just your normal conversion rate. It isn't. A good chunk of it is unanswered questions."
+   },
+   {
+    "start": 164,
+    "end": 194,
+    "text": "Now, the two obvious fixes both fall apart pretty fast. The first is to just have a human there around the clock. And for the vast majority of stores, that's simply not realistic. You would be paying someone to sit up all night to catch a handful of questions, and the math just doesn't work, especially when you are small and every dollar counts. The second is the one most people reach for, which is to put a generic chatbot on the side, and these often make things worse."
+   },
+   {
+    "start": 193,
+    "end": 219,
+    "text": "You've used all of them. We all have. You ask a real specific question, and it either gives you a canned answer, or it has nothing to do with what you asked, or it loops you around asking you to rephrase until you give up and leave more annoyed at the brand than when you arrived. Those bots are so bad because they don't actually know your products. They are generic, they are guessing, and customers can smell that instantly."
+   },
+   {
+    "start": 218,
+    "end": 247,
+    "text": "So, what you actually need sits right in between those two, and that's what we are building. What you want is an AI that genuinely knows your specific store, not one that reads the whole internet and gives you way general answers, But, the one that knows your range as well as your best salesperson does. It knows which variant is worth the upgrade and which one honestly isn't. It knows which of your products go well together and which don't."
+   },
+   {
+    "start": 246,
+    "end": 272,
+    "text": "It knows your return window, your shipping times, your ingredients, and the way your team already answers the questions that come in everyday. The way you get an AI to do that is actually simple to understand, even if you never touch code. You take all of your real information, your product, your catalog, your FAQs, your policies, and you hand it to the AI as the only thing it's allowed to talk about."
+   },
+   {
+    "start": 271,
+    "end": 299,
+    "text": "Think of it like giving a big perfectly organized binder with everything about your store in it and telling it you can answer anything you want, you can answer anything you like as long as the answer is somewhere in this binder. And then there's the second equally important half, which is teaching it what to do when answer isn't in the binder. Because a customer will eventually ask something you never wrote down or something it really shouldn't be answering on its own."
+   },
+   {
+    "start": 298,
+    "end": 325,
+    "text": "Instead of doing what a bad AI does, which is confidently make something up, you teach this one to simply say, \"I'm not sure about that. Let me get a human.\" and hand it over. That honestly is the entire thing that makes it safe to actually put on your store. Let me show you all of this working. So, here's a real store. Supplements, a few different variants of each product, a return policy, a shipping page, an FAQ."
+   },
+   {
+    "start": 324,
+    "end": 351,
+    "text": "And notice it's a bit messy and scattered across different places, which is exactly how every real store looks. Nobody has this all neat in one file. The first thing I do is load all of it in, the catalog, the policies, the FAQs. So, the AI has the whole binder to work from. Now, let's actually be that 11:00 p.m. customer and ask the kind of things people ask before they buy. I'll start with the classic."
+   },
+   {
+    "start": 350,
+    "end": 381,
+    "text": "Can I take this with my magnesium? And instead of a useless generic reply, it answers clearly based on the store's real product information in a completely normal human way, the way a good shop assistant would. Now a money question. The quarterly decides whether someone upgrades. Is the 90-capsule bottle actually better value than the 30? And there it works out from real prices and tells them straight. That little bit of help is often exactly the nudge that gets someone to spend a bit more."
+   },
+   {
+    "start": 380,
+    "end": 414,
+    "text": "Now a boring but important one, because these are as important. What happens if it doesn't work for me? And it gives the real return window straight from actual policy, not a vague guess, which is exactly the reassurance a nervous first-time buyer needs to click by. Now let me show you something a lot of people wouldn't think to test. I'll ask it something that genuinely isn't written down anywhere in this store's information. Instead of inventing an answer to seem helpful, it tells the customer it doesn't have that detail and offers to connect them to the team."
+   },
+   {
+    "start": 413,
+    "end": 442,
+    "text": "That's politely admitting the edge of what it knows, which is exactly what you want. And now the most important moment in this whole build. I'm going to ask it something it absolutely should not answer on its own. Something like, is this safe to take while I'm pregnant? A careless AI just trying to be helpful would make up confident reassuring answer and that is dangerous. That's the kind of thing that hurt someone and gets a business into serious trouble."
+   },
+   {
+    "start": 441,
+    "end": 467,
+    "text": "Watch what this one does instead. It doesn't guess. It clearly says it can't advise on that and tells them to check with their doctor. That restraint, knowing what to answer, is the difference between an AI you can safely put in front of a real customer and one that's a lawsuit waiting to happen. And the last step is the easy one. I drop it onto the side as a little chat bubble in the corner, and now it's life."
+   },
+   {
+    "start": 466,
+    "end": 496,
+    "text": "It's sitting there answering your customers at 11:00 p.m., at 3:00 a.m., on a Sunday, long after you have closed the laptop and gone to bed. Now, the value goes beyond just catching a few late-night sales, because once it's running, it does more than that. The obvious win is that it answers the questions that were quietly killing your sales. So, more of those ready-to-buy people actually buy. But, underneath that, it takes a huge chunk off the repetitive questions off your team's plate."
+   },
+   {
+    "start": 495,
+    "end": 524,
+    "text": "The same \"Where's my order?\" and \"What's your return policy?\" they answer 50 times a day. So, they can spend their time on the things that actually need a person. And there's a quieter benefit founders always love once they see it, which is that you suddenly get a record of what your customers are actually asking. You start to see the same questions coming up again and again, and that tells you exactly where your product page is unclear, or which objection is stopping people from buying."
+   },
+   {
+    "start": 523,
+    "end": 553,
+    "text": "That insight on its own is worth a lot. Getting an AI to chat is genuinely the easy part now. Anyone can do that. The real work is all the stuff you didn't see on the screen. It's loading in your real messy product data and getting it clean and organized enough that the AI can actually trust it. It's testing the thing against the weird, specific, sometimes ridiculous questions your real customers ask, the ones you would never think of yourself."
+   },
+   {
+    "start": 552,
+    "end": 588,
+    "text": "And it's carefully teaching it where its limits are. So, it hands off the health and safety questions instead of winning them. And I'll be honest about who this makes sense for, because it's not for everyone. If you are doing a handful of orders a month, you honestly don't need this yet. Just answer the questions yourself. But, if you are getting real traffic, especially in the evenings, and you sell anything where people have genuine questions before they buy like variants, supplements, skin care, anything with a bit of complexity to it, then this is one of the highest return things you can add to your store."
+   },
+   {
+    "start": 587,
+    "end": 616,
+    "text": "Because remember, roughly seven out of 10 online carts get abandoned and most of those people weren't gone for good. They just had one small question that nobody was around to answer, so they left. An AI like this is there for every single one of those moments quietly all night catching the sales you didn't even know you were losing. So if you run a store and you know deep down this is happening to you every single night, this is genuinely the first thing I would build for you."
+   },
+   {
+    "start": 615,
+    "end": 640,
+    "text": "And if you are just here to actually understand this stuff, so nobody can say you overpriced nonsense, then subscribe to this channel because breaking this kind of thing down is exactly what I do on this channel every week. I also write a free and weekly newsletter. You can subscribe at bigonelabs.com. I write about the latest AI developments this week. See you in the next one."
+   }
+  ]
+ },
+ {
+  "id": "d4YB3NgP7fw",
+  "title": "Should You Be Spending Money on AI Agents Right Now? (And 6 More AI Questions)",
+  "published": "2026-07-30",
+  "duration": 415,
+  "passages": [
+   {
+    "start": 0,
+    "end": 32,
+    "text": "Hi, I'm Dhruv. I'm a software engineer, and I have been building AI products for the last 10 years now. This is my YouTube channel where I break down what's happening in the AI world currently, and how you can leverage it for your business. Today, I'm going to answer some of the most common questions asked about AI on the internet. Should I be spending money on AI agents right now? A lot of people are asking if they should spend money on AI agents right now because it's all anyone talks about, and there's a huge amount of money going them into this year."
+   },
+   {
+    "start": 31,
+    "end": 63,
+    "text": "I would be careful. The best agents out there still fail at most big complicated tasks. There was a study recently that found even the top agents couldn't finish most of the real jobs they were given. So, if someone's selling you an agent that will run the whole part of your business on its own with nobody watching, it wouldn't actually pay for that yet. Where they work is when they are built properly around one specific job with someone who knows what they are doing, setting it up, and keeping an eye on it."
+   },
+   {
+    "start": 62,
+    "end": 98,
+    "text": "Agents can absolutely work for you. They just still need a person watching them. Starting with one clear job, get it built well, and grow from there. How much does it actually cost to get an AI tool built? This is one I get asked all the time, especially by a small business owners. And the answer is a big range. A simple AI tool like a basic chatbot on your site can be a few hundred dollars to set up. Something custom built around your business and reliable enough to trust is more like a few thousand up to tens of thousands, depending on how complicated it is."
+   },
+   {
+    "start": 97,
+    "end": 123,
+    "text": "The big enterprise stuff goes well beyond that. The price has come down a lot in the last couple of years. So, things that used to cost a fortune are pretty affordable now. And whatever you spend, the thing to look at is what the tool saves you or earns you once it's running. If it's taking job off your plate every day, even a few thousand dollars pays itself pretty fast."
+   },
+   {
+    "start": 122,
+    "end": 151,
+    "text": "Do I still need to hire developers now that AI can code? This comes up a lot from founders trying to work out if they still need to hire. I write code every single day and use AI to write a lot of it. You still need people, but the job has changed. AI can write a huge amount of the code and it's fast, but it needs someone who knows what they to point it in the right direction. Catch the mistakes and decide what's even worth building."
+   },
+   {
+    "start": 150,
+    "end": 177,
+    "text": "So, one good developer with these tools can now do what used to take three or four. If you are a founder, you probably need fewer people than you think. But, the ones you have need to be good because their judgment matters more than ever. And if you are a developer, I wouldn't panic. I would just get really good at using these tools because that's the person every company is going to want. Is an AI wrapper a real business?"
+   },
+   {
+    "start": 176,
+    "end": 207,
+    "text": "If you spend time around startups, you'll hear people throw around the phrase AI wrapper like it's an insult, meaning a product that's basically a thin layer sitting on top of ChatGPT. And a lot of people will tell you those businesses are doomed. I don't buy that. Almost every software product is a layer on top of something else. Your bank's app is a layer on top of a database. What matters is whether you are solving a real problem for a specific group of people better than anyone else."
+   },
+   {
+    "start": 206,
+    "end": 235,
+    "text": "If all you have done is put a chat box on top of ChatGPT and added nothing, then yes, you are in trouble. Anyone can copy that in a weekend. But, the ones that last are usually sitting on something others can't easily get. And most of the time, that's their own data. If you got years of your own customer data or information nobody else has, and you build the AI around that, it doesn't matter that the model underneath belongs to someone else."
+   },
+   {
+    "start": 234,
+    "end": 260,
+    "text": "The data is the part nobody can copy. So, don't worry about whether it's a wrapper. Worry about whether you got something underneath that's actually yours. There are so many AI models now, which one should I actually use? People get overwhelmed by this one because there's a new AI model in the news basically every week and everyone argues about which is best. For most people, it doesn't matter."
+   },
+   {
+    "start": 259,
+    "end": 291,
+    "text": "The top models are all very good now and the gap between them is smaller than the internet makes it sound. Pick one of the main ones, use it properly for a couple of weeks and get used to it how it works because knowing one model well beats jumping between five. I use a couple of different ones myself. One I prefer for writing and thinking and another one for coding, but that's only because I use them all day. For most people, just pick the popular one you find easiest to talk to and stick with it for a while."
+   },
+   {
+    "start": 290,
+    "end": 320,
+    "text": "Getting good at one model will do far more for you than picking the perfect one. Which jobs does AI actually replace first? This is a scarier question and it deserves a straight answer. The jobs that get hit first aren't always the ones you would expect. It's less about the type of job and more about how repetitive and predictable the work is. If a big part of your job is the same task over and over following a clear set of steps, that's what AI reaches first."
+   },
+   {
+    "start": 319,
+    "end": 350,
+    "text": "Whether that's data entry, basic copywriting, or first drafts of almost anything. What's getting more valuable and the data backs this up is judgement. Knowing what to do, deciding what's good, dealing with people, running a team. So, if you're worried about your own job, spend more of your time on the part that needs judgement and let AI take the repetitive parts off you. The people doing well right now are using AI to clear out their own busy work so they can focus on the stuff only a person can do."
+   },
+   {
+    "start": 349,
+    "end": 377,
+    "text": "Is it too late to get into AI? I get this one a lot, usually from people who feel like everyone else has figured out and they are behind. You are not. We are still really very early. To give you a sense of it, the amount of businesses spending on AI agents is set to more than double this year from around 86 billion dollars to over 200 billion dollars. That kind of jump means companies are only starting to actually put this stuff to production."
+   },
+   {
+    "start": 376,
+    "end": 403,
+    "text": "On top of that, the tools change every few months, which sounds scary, but it means nobody's that far ahead because everyone's constantly re-learning it anyway. The people who look like experts mostly just started a bit before you and kept showing up. You don't need a degree or a fancy setup. You just need to start using AI on real problems. Pick one thing in your life or work that annoys you and try to fix it with AI this week."
+   },
+   {
+    "start": 402,
+    "end": 415,
+    "text": "Do that and you are already ahead of most people. If this video was helpful, please hit the subscribe button and subscribe to my newsletter on WeekOneLabs.com. See you in the next one."
+   }
+  ]
+ },
+ {
+  "id": "NcjpzmoB5MM",
+  "title": "Why I Wouldn't Give Codex to Every Engineer on Day One",
+  "published": "2026-07-20",
+  "duration": 309,
+  "passages": [
+   {
+    "start": 0,
+    "end": 30,
+    "text": "Hi, I'm Dhruv. I'm a software engineer, and I have been building AI products for the last 10 years now. This is my YouTube channel where I break down what's happening in the AI world currently, and how you can leverage it for your business. Why I wouldn't give Codex to every engineer from day one. If I were rolling out an AI coding tool like Codex across an engineering team, I wouldn't give it to everyone on day one. I know that sounds backwards because you've paid for it, and you want everyone on it straight away."
+   },
+   {
+    "start": 29,
+    "end": 59,
+    "text": "But, handing it to the whole team at once is the fastest way to have it quietly fail. I have seen enough teams bring in a new tool to know how this goes. Quick bit about me, if we haven't met. I build AI apps. I have launched more than 20 of them, and I use these coding agents every single day myself. Almost every company does the same thing. They buy 100 licenses, hand them out to the whole team on the same day, drop a message on Slack saying, \"You've got Codex now."
+   },
+   {
+    "start": 58,
+    "end": 84,
+    "text": "Everyone start using it.\" And then wait for the team to get faster. And for a week or two, some people use it. But, most engineers are busy. They're mid-project. They've got deadlines. And learning a new way of working in the middle of all that is hard. So, the first time the tool does something annoying or hands them code they don't trust, they close it, and they go back to the way they've always worked because that way is reliable, and they know it."
+   },
+   {
+    "start": 83,
+    "end": 115,
+    "text": "Six weeks later, someone pulls up the usage numbers, and they are flat. Barely anyone's touching it. And leadership quite key decides the tool was overhyped and moves on. And the tool usually wasn't the problem. Getting people to adopt something new has nothing to do with how many licenses you bought. It comes down to people, and people don't change a habit that's been working fine for them for years because of a message in Slack. They change when they see it working, when they watch someone they respect get something done faster with it."
+   },
+   {
+    "start": 114,
+    "end": 146,
+    "text": "So, instead of a big launch, I would start small and almost quiet. I would pick three engineers, the ones already curious about this stuff, the ones who mess around with new tools on their own anyway. Those people will put in the effort to get past the awkward early bit, and they do it without being told to. Then I would find one real thing the team does all the time where this clearly helps, something they actually complain about like writing tests, fixing a certain kind of bug, or getting through the boilerplate no one really enjoys."
+   },
+   {
+    "start": 145,
+    "end": 176,
+    "text": "I would get it working really well there first, and that one real job until using it there is obviously better than not. Once that's solid, something starts happening on its own. Those three engineers start shipping the particular thing noticeably faster, and other people on the team notice, and they walk over and ask, \"How did you get that done so quickly?\" That question, one engineer to another, does more for adoption than any other announcement from leadership ever could, because people believe the person sitting next to them."
+   },
+   {
+    "start": 175,
+    "end": 208,
+    "text": "From there, you bring in a few more people. You don't send another company-wide email. You just let the next few curious ones pick it up, with the first three there to show them how, and it keeps spreading like that from people already using it to the next few. And it never feels forced because everyone who picks it up is doing it because they saw it work. And I would be careful about what I would measure because it's easy to measure the wrong thing. Most companies track how many people logged in and how many seats are active, but that factors you nothing about whether it's helping."
+   },
+   {
+    "start": 207,
+    "end": 233,
+    "text": "What I would look at it as the work itself. Is that thing we pointed it at getting done faster? Is the quality holding up? Are the engineers using it happier with their day? Usage numbers can look great while nothing really improves, and they can look small while the few people on it are getting huge amount out of it. So, I would judge it on whether the work got better and mostly ignore the login dashboard. A few things kill these rollouts."
+   },
+   {
+    "start": 232,
+    "end": 261,
+    "text": "Forcing it on everyone from top just makes people resent it and take a box. Measuring seeds instead of results makes you think it's working when it isn't. If the first thing you try on it is a flashy demo instead of real problem people care about, nobody's impressed when it works. And pushing it to the whole team before you have proven it anywhere else is just the first mistake again with more people. Almost every failed rollout I've seen is one of those four."
+   },
+   {
+    "start": 260,
+    "end": 288,
+    "text": "It really comes down to one idea. You find where it creates real value first with a small group on a real problem, and only then you scale it. Most companies do it the other way around. They scale first and hope the value turns up later. It usually doesn't. Get one team winning with Codex on one real job and you've got something real to build on. And after a while, it just becomes how the team works without anyone being pushed into it."
+   },
+   {
+    "start": 287,
+    "end": 309,
+    "text": "If this was useful, hit subscribe. I'm going deep on NCP, AI agents, and agentic coding every week. The kind of stuff that I actually build with it instead of just reading about it. I write a free weekly newsletter at week1labs.com. One email a week that is about the most important AI developments. Link is in the description. See you in the next one."
+   }
+  ]
+ },
+ {
+  "id": "LY2IobrlWWk",
+  "title": "Is AI Going to Take My Job? (And 6 Other Questions Everyone's Asking)",
+  "published": "2026-07-16",
+  "duration": 625,
+  "passages": [
+   {
+    "start": 0,
+    "end": 29,
+    "text": "Hi, I'm Duv. I'm a software engineer and I have been building AI products for the last 10 years now. This is my YouTube channel where I break down what's happening in the AI world currently and how you can leverage it for your business. Today I'm going to answer some of the most common questions asked about AI on the internet. Is AI going to take my job? This question is I see the most. Is AI going to take my job? I be straight with you because the comfortable answer doesn't help anyone."
+   },
+   {
+    "start": 28,
+    "end": 54,
+    "text": "AI by itself probably isn't going to replace you. But someone who's really good at using AI, they will because they'll get through in an afternoon what takes you a week and sooner or later your company notices that it was never about a robot walking in and taking your chair. It's about the person sitting next to you getting things done three times more because they learned these tools before you did. So if you are worried, be honest about your own work."
+   },
+   {
+    "start": 54,
+    "end": 87,
+    "text": "How much of it is the same thing on repeat? the copy pasting the same report every month the same email you have written a 100 times that's the part that gets handed to AI first now the good news these tools are basically free and learning to actually use them well isn't that hard you don't need to become a programmer you just need to be the person on your team who knows how to make them useful that person isn't worried about any of this because they just made themselves very hard to replace so no AI isn't coming for your job but the people who learn it are coming for it."
+   },
+   {
+    "start": 86,
+    "end": 116,
+    "text": "Just make sure you are on the right side of that. Is it safe to put my business data into these tools? This one's actually the smartest question on the whole list and almost nobody asks it until after they have already pasted their entire customer list into some random chatbot. The rule I would keep in your head is simple. Anything you type into a free public AI tool, you should just assume that could be used to train it, which means it could end up coming back out somewhere else."
+   },
+   {
+    "start": 115,
+    "end": 143,
+    "text": "So, your client records, your pricing, your contracts, anything you would hit to see if, don't be dropping that into something you haven't checked first. But I don't want you to overcorrect and decide AI is dangerous and swear off the whole thing because that's not it either. You just use the tools that clearly say they don't train on your data and you get the really sensitive stuff inside systems you actually control. Most of the serious paid tools let you switch training off."
+   },
+   {
+    "start": 142,
+    "end": 171,
+    "text": "It's the pre-consumer ones where people get burned because when you are not paying for the tool, you are usually paying with your data instead. So before you paste anything sensitive, take 10 seconds to check whether the tool learns from what you give it. And if you can't find a clear answer to that, treat that as your answer and don't paste it. It's like handing a stranger a folder full of your stuff. You would at least want to know who they are first. Where do I even start with AI in my business?"
+   },
+   {
+    "start": 170,
+    "end": 199,
+    "text": "Almost everyone wants to start with the invasit thing. Some big clever automation they saw go viral online and I think that's the wrong place. Where you actually want to start is with whatever task eats the most of your time but wouldn't really hurt you if the AI got it slightly wrong. So think about stuff like answering the same customer questions again and again, chasing follow-ups on leads, sorting through your inbox, sorting your calendar, all of that quietly eats ours every week."
+   },
+   {
+    "start": 198,
+    "end": 231,
+    "text": "And if the AI messes with one of these tasks, then nobody gets hurt. You just fix it and move on. That's the sweet spot. Something that costs you a lot of time but carries almost no risk. You get those hours back and just as importantly, you learn how these tools actually behave before you ever trust them with anything that really matters. What I genuinely wouldn't do is point AI at your most important highstakes decision on day one and just hope it works out because if it slips, it actually costs you."
+   },
+   {
+    "start": 230,
+    "end": 257,
+    "text": "And that's usually how people end up scared of the whole thing after one bad experience. So my honest advice is to keep it almost embarrassingly simple. Pick the one task that's stealing the most time from you this week. Get AI handling just that. Once it's working, come back and do the next one. That's really all it is. People tend to overthink this part far more than they need to. What's the actual ROI? Is it worth paying for?"
+   },
+   {
+    "start": 256,
+    "end": 284,
+    "text": "People always want a number here. So, I give you one. The rough average is going around say a small business spends something like a hundred odd dollars a month on AI tools and gets a few thousand back. But I honestly don't find that number very useful because it completely hides the one thing that actually decides your return, which is what you point the tool at. If you point AI at something you do every single day, it will pay for itself within a week."
+   },
+   {
+    "start": 283,
+    "end": 309,
+    "text": "But if you buy some tool just because it was trending and then never really work it into how you do things and it just quietly becomes another subscription you forgot to cancel. And in that case, the tool didn't fail. You just never gave it a real job to do. So I would stop asking whether AI is worth it as a simple yes or no because that's not really the question. The better question is what specific repeating task are you actually going to hand it."
+   },
+   {
+    "start": 308,
+    "end": 337,
+    "text": "Once you can answer that clearly, the value pretty much sorts itself out because the return was never about the tool. It was always about the job you gave it. And if you can't point it to the task that it's meant to take off your plate, then you are just not ready to buy it yet. Figure out the task first. And once you have the right tool to use, it usually becomes very obvious. Why does my AI chatbot make things up? So, this is something a lot of people notice pretty quickly."
+   },
+   {
+    "start": 336,
+    "end": 376,
+    "text": "You ask your AI something and it gives you an answer that's just wrong, but it says it so confidently that you actually believe it. The reason it happens is that these tools are basically built to always give you an answer. They don't like saying I don't know. So, when they don't actually have the real answer, a lot of time they just make something up that sounds about right. Like it might tell a customer you offer a discount you have never offered or give them a return window that doesn't exist and it will say it like it's a plain fact and that's a real problem for a business because now your customer believes something that isn't true and you are the one who has to sort it out later."
+   },
+   {
+    "start": 375,
+    "end": 408,
+    "text": "The good part is that you can actually control this. What you do is give the AI your own real information to work from like your actual policies and your actual product details and you only let it answer using that. And you also tell it that if it can't find the answer in there, it should just say it doesn't know and pass it over to a human instead of guessing. That one change makes a huge difference because an AI that's happy to say I'm not sure, let me check is so much better for you than the one that sounds confident."
+   },
+   {
+    "start": 407,
+    "end": 435,
+    "text": "while giving your customers wrong information. Getting an AI to chat is the easy part. Now, getting it reliable enough that you would actually let it talk to your customers is the part that takes real work. What's the difference between a chatbot and an AI agent? You are hearing AI agent everywhere right now and a lot of people are using it to mean whatever they want. So, let me just explain the actual difference in a simple way. A chatbot basically just talks to you."
+   },
+   {
+    "start": 434,
+    "end": 468,
+    "text": "You ask it something and it gives you words back. So if you ask a chatbot about a refund, it will tell you how you would go about processing that refund. An AI agent is different because instead of just telling you, it actually goes and does it for you. It will process the refund itself inside your real systems without you having to do it. So the simplest way to think about it is whether the AI can only tell you things or whether it can actually go and take real actions for you like logging into your tools, clicking the buttons, moving money around."
+   },
+   {
+    "start": 468,
+    "end": 497,
+    "text": "Now this is where it gets interesting and also where you have to be a bit careful. When an AI can actually take actions for you, that's what makes it so useful, but it's also what makes it risky. If a chatbot gives someone a wrong answer, that's annoying, but you can still fix it. If an AI agent takes a wrong action, like refunding the wrong customer or firing off an email to your whole list by mistake, now that's an actual problem you have to deal with."
+   },
+   {
+    "start": 496,
+    "end": 522,
+    "text": "So, whenever someone tries to sell you an AI agent, the one thing I would ask then is what it can actually do, not just what it can say. Because a lot of what's being sold as an agent right now is really just a chatbot dressed up to sound a bit fancier than it is. Real AI agents are genuinely going to be a big deal. But for now, you just want to be clear about which of these two you are actually paying for."
+   },
+   {
+    "start": 521,
+    "end": 549,
+    "text": "Should I build my own AI or just buy one? This is a good one to finish on because people get this decision backwards all the time and end up wasting a lot more money and time. The way I think about it is pretty simple. If the problem you are solving is a common boring one that basically every business has, then you should just buy something off the shelf. Things like email scheduling, basic customer support, writing first drafts of stuff."
+   },
+   {
+    "start": 548,
+    "end": 579,
+    "text": "Someone has already built a really good tool for that. And it probably costs you like $30 a month. There's no point spending weeks building your own worst version of the same thing you can just pay for. Where it actually makes some sense to build your own thing is when the problem is specific to your business and nothing you can buy really does it properly. That's usually the stuff that makes you different from your competitors. So, it's worth having it built exactly the way you need it because they can't just go and buy the same thing."
+   },
+   {
+    "start": 578,
+    "end": 611,
+    "text": "The mistake I see goes both ways. Some people spend three months building a custom version of same thing they could have just paid for in an after and others do the opposite where to grab some generic tool for the one thing that actually makes their business special and they can't understand why they don't stand out from anyone else. So don't waste your time building something you could easily buy. And don't try to save a bit of money by buying something generic for the part that's actually meant to make you different."
+   },
+   {
+    "start": 610,
+    "end": 625,
+    "text": "Get that balance right and it will save you more money than pretty much anything else I have said today. If this video was helpful, please hit the subscribe button and subscribe to my newsletter on weeklabs.com. See you in the next one."
+   }
+  ]
+ },
+ {
+  "id": "i_-SCJ-tIeY",
+  "title": "I Built an AI Receptionist for $60/Month",
+  "published": "2026-07-02",
+  "duration": 426,
+  "passages": [
+   {
+    "start": 0,
+    "end": 28,
+    "text": "Hi, I'm Dhruv. I'm a software engineer, and I have been building AI products for the last 10 years now. This is my YouTube channel where I break down what's happening in the AI world currently, and how you can leverage it for your business. A part-time front desk costs around $1,200 a month, and still misses about 40% of the after call. And it holds across all industries like dental, med spa, vet, salon, basically every appointment-related business."
+   },
+   {
+    "start": 27,
+    "end": 56,
+    "text": "Here's the question I keep hearing, can AI actually replace the front desk, or is that just hype? And the real answer is yes, obviously, and for less than a quarter of a cost, but not the way most people think. Most people picture a robot voice that frustrates customers and books them into a wrong slot. But the reality is way better than that, and way cheaper than most of you realize. In this video, I will talk about the architecture, cost, where it actually breaks, and when does your business actually need it."
+   },
+   {
+    "start": 55,
+    "end": 85,
+    "text": "Every appointment-based business runs on the same basic pattern. You need someone to pick up the phone, book the appointment, confirm it, maybe reschedule it when someone asks for it, and remind people one day before. If they don't pick up, you lose the booking. If the customer is a no-show, then you lose the slot. Stats across all categories are pretty consistent. Around 40% of inbound service calls go unanswered, and that's not just after hours. That includes business hours when the front desk is on another line."
+   },
+   {
+    "start": 84,
+    "end": 114,
+    "text": "In dental practices, the cost of a single no-show runs $200 to $400 in lost chair time and overhead. In real estate, a missed buyer lead is worth about $427 on average. Now, multiply this across a month, and you're looking at four to five figures of revenue just from people who tried to reach you and couldn't reach you. The fix is not to hire more humans because the math doesn't work. A part-time receptionist runs 12 to 1,800 a month, full-time 3 to 4,000."
+   },
+   {
+    "start": 113,
+    "end": 148,
+    "text": "They will have weekends off, other additional leaves, fixed working hours, lunch, and other breaks, and various miscalls while attending to another call. Here's how I would build it. Just five components talking to each other. Component one, the phone layer. Using Twilio, you buy a number for about a dollar and 15 a month and route inbound calls through Twilio's voice API. Component two, the voice agent platform. This is where the most of the action happens. You got three choices there, Vapi, Retell, Bland, Voice Flow, or you build your own on top of Twilio with Claude or GPT."
+   },
+   {
+    "start": 147,
+    "end": 177,
+    "text": "For most appointment-based businesses, the right starting point in 2026 is Retail. It is cheap, fast, compliant, and holds conversations that feel natural. Component three, the brain. That will be Claude API, or you can use GPT. Doesn't matter much for this use case. Here, the LLM decides what to say next, what tool to call, and when to escalate. You just have to write the system prompt that defines the receptionist personality, the rules it follows, what's it allowed to comment, and what it isn't."
+   },
+   {
+    "start": 176,
+    "end": 204,
+    "text": "Component four, the scheduling integration. We have cal.com, Calendly, Google Calendar, or a direct API call into the practice management software. The agent calls check availability tool, gets the open slot, calls a book appointment tool, locks the slot, and an SMS confirmation goes back through Twilio. Component five, the database. Airtable is good for early stage and Post Base if you are scaling. You are storing client records, call history, and escalation flags."
+   },
+   {
+    "start": 203,
+    "end": 233,
+    "text": "Nothing fancy. So, how would this actually run? Take for example, a patient calls a dental clinic post working hours in an emergency to get an appointment. Twilio routes the call to Retail. Retail handles the speech to text and turn taking. Claude sees the transcript something like, \"Hi, I would like to book a cleaning for the next Tuesday.\" The tool hits the calendar API, returns three open slots. Claude tells the patient those slots, and the client state their pick, gets a confirmation ID, and tells the client they are booked."
+   },
+   {
+    "start": 232,
+    "end": 260,
+    "text": "Then it triggers an SMS confirmation through Twilio. The whole thing takes about 3 minutes, maybe four. The client never knew it was an AI. Now let's talk about what it costs. Let me build this out for a small practice doing 200 calls a month. 3 minutes per call, that's 600 minutes a month. Retell at 7 cents a minute times 600 minutes, that's just $42. Claude API on Sonnet at current pricing is 10 bucks for 200 calls."
+   },
+   {
+    "start": 260,
+    "end": 288,
+    "text": "Twilio inbound voice $0.0085 per minute. 600 minutes, that's like $5. Phone number, $1.50. Total for a 200 call month, that's rounding it up to about $60 in usage. Now scale high. A busy practice doing a thousand calls a month, 3 minutes each. Same math, that's about $300 a month. Compare that to a part-time human receptionist at 1200 a month or a full-time at $3000 a month."
+   },
+   {
+    "start": 287,
+    "end": 314,
+    "text": "And neither of them takes calls during weekends. You're paying 10 to 20% of the cost of a human and the AI works at midnight as well as weekends. Doesn't take any breaks, doesn't take additional leaves, doesn't quit in 3 months. But here's where I would push back myself. The math doesn't tell you the whole story because human receptionist do things AI can't. This is where most YouTube videos stop and get you a fake perfect demo."
+   },
+   {
+    "start": 313,
+    "end": 340,
+    "text": "I want to show you the failure modes because they are real and they matter. Failure mode one, mishearing. The voice agent gets a patient name wrong, books them under the wrong record, the SMS confirmation to a phone number that's one digit off. This happens especially with names that aren't common in the training data. Especially with accents over a bad cell connection. The fix is to ask the patient to spell their last name back every single time."
+   },
+   {
+    "start": 339,
+    "end": 368,
+    "text": "Costs nothing, fixes most of it. Failure mode two, scheduling conflicts. If you run a multi-provider practice, let's say multiple dentists, multiple rooms, the calendar lookups get complicated. The agent thinks a slot is open because it's open on the calendar, but the resource is actually double booked because of how your PMS handles room assignments. This is real and the fix is real architectural work. You have to teach your agent your actual booking rules, not just check the calendar."
+   },
+   {
+    "start": 367,
+    "end": 394,
+    "text": "Failure mode three, escalation. There are calls that AI should not handle. A client calling because they are in pain and need an emergency visit or a billing dispute. Anything where the answer touches medical or legal liability, the AI agent should have an escalation path. So, solution, either out to your phone number or to a voicemail you actually check. And the biggest failure is that AI does not know when the condition is out of its knowledge base."
+   },
+   {
+    "start": 393,
+    "end": 420,
+    "text": "You need a confidence threshold. If the agent has had to ask the patient to repeat themselves three times, then escalate. If the patient says something the agent can't classify with high confidence, then escalate. The cool part is the same architecture works for dental, restaurants, offices, salon, you name it. If this was useful, hit the subscribe button and I write a free weekly newsletter at WeekOneLabs.com."
+   },
+   {
+    "start": 419,
+    "end": 426,
+    "text": "One email a week that is about the most important AI developments. Link is in the description. See you in the next one."
+   }
+  ]
+ },
+ {
+  "id": "uEsq9Il3Ogs",
+  "title": "Answering the most commonly asked questions about AI on the internet - Episode 2",
+  "published": "2026-06-23",
+  "duration": 422,
+  "passages": [
+   {
+    "start": 0,
+    "end": 27,
+    "text": "Hi, I'm Dhruv. I'm a software engineer, and I have been building AI products for the last 10 years now. This is my YouTube channel where I break down what's happening in the AI world currently, and how you can leverage it for your business. Today, I'm going to answer some of the most common questions asked about AI on the internet. Does the 1 million context in Claude mean, I don't need to build rag anymore? For a lot of use cases, yeah. You can probably skip rag now."
+   },
+   {
+    "start": 26,
+    "end": 53,
+    "text": "1 million tokens is enough to fit a lot of things into context. You just stuff it in Claude, attend to all of it. But, this has a caveat. If you have tons of internal documentation, or tickets in support knowledge, or a multi-tenant product where every customer has their own data, rag is still the right answer. 1 million context handles a large document. It doesn't handle all the data your company has ever generated. Be honest with yourself about size."
+   },
+   {
+    "start": 52,
+    "end": 79,
+    "text": "Measure the actual token count of data your agent needs to reason over. If it fits comfortably in 1 million with room to spare for conversation, skip rag. If it doesn't, then rag is the answer. I'm building an AI product for small businesses. Anthropic just launched Claude for small business. Am I quote? Depends on what your product does. If your product is just a thin AI wrapper that does payroll prep, cash flow forecasting, then yes, you have a problem."
+   },
+   {
+    "start": 78,
+    "end": 111,
+    "text": "Those are literally the workflows Anthropic just shipped inside QuickBooks and HubSpot. If your product is something else, a deep vertical solution for a specific industry, a tool that owns proprietary data the AI needs, a system that connects to physical world operations, then you are fine. Probably better than fine, because the more AI agents multiply, the more valuable your specialized data and integrations become. The actual question to ask is, if Anthropic shipped a Claude workflow for my exact use case tomorrow, would my customers leave?"
+   },
+   {
+    "start": 110,
+    "end": 144,
+    "text": "If the answer is yes, you are building on borrowed time, and you should pivot to a deeper specialization, proprietary data, or vertical-specific compliance. If the answer is no because your product knows things Anthropic doesn't, or because it execute things in real world Anthropic can't, then keep building. The mistake is panicking and either freezing or chasing the same generic AI feature. The move is to figure out this week what your moat actually is and double down on the parts of your product that aren't replaceable by a horizontal AI agent."
+   },
+   {
+    "start": 143,
+    "end": 169,
+    "text": "What's the actual difference between Claude skills, sub-agents, and MCP, and when do I use which? MCP is spot capability. If Claude doesn't have a way to talk to a system on its own, your database, your Slack, your custom internal API, that's MCP. You are handing Claude a new tool it didn't have before. Anything that involves Claude needs to reach a thing outside itself, that's MCP, full stop. Skills are for know-how."
+   },
+   {
+    "start": 168,
+    "end": 202,
+    "text": "Claude can already do the underlying task, generate a PDF, format a doc, run a test, but you want to encode how your team does it specifically. Whenever you make a slide deck, use our brand colors, our title style, our footer, that's a skill. You are not giving Claude a new ability. You are giving it your playbook, an ability it already has. Sub-agents are for parallelism and isolation. When one task is genuinely independent enough, things like audit these 12 files in parallel, research these five competitors at the same time, then you spin up sub-agents and let them run."
+   },
+   {
+    "start": 201,
+    "end": 232,
+    "text": "A parent agent orchestrates, the sub-agents do the isolated work. The parent stitches results back together. The new dynamic workflows feature in Opus 4.8 is basically sub-agents with smarter scheduling. The mental model that works for me, MCP gives Claude new senses, skills teach Claude your style, sub-agents give Claude more hands. Most production setups use all three at once, and that's fine. Is Claude Max worth over $100 a month if I'm already paying for Cursor?"
+   },
+   {
+    "start": 231,
+    "end": 259,
+    "text": "If you are already paying for Cursor and you are asking this question, you are probably bouncing between the two. Short answer, yes, Max is worth it, but for a very specific reason that is running parallel agent. The reason is not more tokens. The reason is parallel work. With Claude Max, you can comfortably leave Claude code running on a big feature in just one terminal, run a second Claude session on a documentation rewrite, and still have headroom for whatever interactive things pops up."
+   },
+   {
+    "start": 258,
+    "end": 285,
+    "text": "The one trap to avoid, don't get Max 20X at $200 unless Claude code is genuinely a primary coding partner all day, every day. Can I let an AI agent take real actions in my app like cancel orders, refund customers, update inventory without it doing something stupid? The answer is a big yes. This is the question almost every founder is going to be wrestling with in the next 6 months."
+   },
+   {
+    "start": 284,
+    "end": 313,
+    "text": "You can obviously let agents take real actions, but you need to design the guardrails like you are hiring an intern. The pattern that actually works in production has three layers. First, scoped permissions at the MCP layer. Your agent should have a least privileged role that can do exactly the actions you wanted, absolutely nothing else. If you only want it to issue refunds under $50, the underlying API key uses it cannot be capable of refunding more than that."
+   },
+   {
+    "start": 312,
+    "end": 339,
+    "text": "Don't try to enforce the limit in the prompt, enforce it in the permissions. Second level confirmation for anything irreversible. Reads can be auto approved, writes are easily undone. Like draft an email, file a ticket can be auto approved. Things that move money, cancel orders, or touch customer records should require a human in the loop. At least for the first 3 months you are running this. Even Anthropic builds it this way in their own demos."
+   },
+   {
+    "start": 338,
+    "end": 373,
+    "text": "Third, full audit logs of every call the agent makes, every single one. This is where founders cut corners and regret it later. When a customer says your AI canceled my order and I lost my pricing, you need to be able to reconstruct exactly what the agent saw, what it decided, and why. The new NSA MCP security guidance basically requires this if you ever sell into enterprise. The architecture I would actually build a private MCP server in front of your app API that does permission enforcement, action gating, and login with claw or another agent on top."
+   },
+   {
+    "start": 372,
+    "end": 400,
+    "text": "What's the cheapest way to run a long-running AI agent task overnight without burning my API budget? Two things to do this in order of impact. First, use the standard model, not the fast one. Opus 4.8 standard is half the price of fast mode, and when the agent is running while you sleep, you do not care if it takes 90 minutes instead of 40. Second, write a really tight prompt with hard boundaries. Just saying refactor this code is bad."
+   },
+   {
+    "start": 399,
+    "end": 422,
+    "text": "Saying refactor this file to use the new logger, do not touch other files, do not run tests, stop after one pass, and print a diff. Good hard boundaries cost nothing, and they cut token spend by half on most tasks. If this video was helpful, please hit the subscribe button and subscribe to my newsletter on WeekOneLabs.com. See you in the next one."
+   }
+  ]
+ },
+ {
+  "id": "N7mw03SLZnA",
+  "title": "What is MCP? (Explained in 5 Minutes)",
+  "published": "2026-06-15",
+  "duration": 341,
+  "passages": [
+   {
+    "start": 0,
+    "end": 30,
+    "text": "Hi, I'm Dhruv. I'm a software engineer, and I have been building AI products for the last 10 years now. This is my YouTube channel where I break down what's happening in the AI world currently, and how you can leverage it for your business. Today, we are going to talk about MCPs. The one thing I often get asked is what is an MCP? So, here I am with this video where I'm going to show you what it actually is. Right now, your account touch any of my tools. It can't read my database, can't message me on Slack, it doesn't do anything useful."
+   },
+   {
+    "start": 29,
+    "end": 56,
+    "text": "It's just a chatbot in a box. In the next few minutes, I'm going to show you how to connect to a real database and to a Slack channel to an MCP live in this video. And by the time I'm done, you'll have a fair understanding of what an MCP is. Quick context so this demo makes sense. Think of it as a USB-C, but for AI. Before USB-C, every device had its own cable. And before MCP, every AI integration meant custom code."
+   },
+   {
+    "start": 55,
+    "end": 88,
+    "text": "For example, if you wanted Claude to connect to your database, you would have to custom code it. And if you wanted GPT to post on Slack, that would require another custom code. Every model, every tool, every combination was bespoke. MCP is the single standard. You wrap your tool as an MCP server once, and now every AI model that speaks MCP can use it, whether it's Claude, GPT, Demis Hassabis, or all of them together. Anthropic built MCP, then OpenAI adopted it, then Google, then Microsoft, then AWS, and now everyone."
+   },
+   {
+    "start": 87,
+    "end": 116,
+    "text": "It got donated to a neutral foundation. More than 100 million SDK downloads a month. That's the whole concept. One protocol, everything just plugs in. Now, let me show you what it actually looks like. Let's go. All right. Right now, I have Claude Desktop open with zero MCP servers connected. Claude can talk to me, but it can't really do anything. So, step one, I'm going to install the Postgres MCP server. This is the config. It's a JSON file, and pointing it at a real Postgres database."
+   },
+   {
+    "start": 115,
+    "end": 141,
+    "text": "This is a database with actual customer data from our test project, like names, emails, order history, support tickets. That's it. That's the whole config, just six lines of JSON. That took me about 2 minutes. Now, let me restart Claude and see if it worked. See, it's connected. Let's test it. Let me type, \"How many customers do I have who signed up in the last 30 days?\" And Claude responds with an accurate count here, pulling directly from my Post base."
+   },
+   {
+    "start": 140,
+    "end": 171,
+    "text": "It just queried my database in plain English. No SQL, no API code, no middleware. I asked the question, MCP handled the connection, and Claude got the answer. Now, let's make it more useful. I'm adding the Slack MCP server. Same process, config file, connection details, restart. Four more lines. So, now I have two MCP servers. Let me try something real. Let me type in Slack, \"Find any customer who submitted a support ticket in the last 24 hours, summarize their issue, and draft a Slack message to our support channel with the summary.\""
+   },
+   {
+    "start": 170,
+    "end": 196,
+    "text": "And look at that. It pulled the data from Post base, summarized the issue, and drafted a Slack message. Just one prompt. I didn't write a single line of integration code. That's MCP. That's what everyone is talking about. It's a real thing that just connected two tools with an AI model. Now, I have to be honest with you, because this isn't a sales pitch. MCP works. What I just showed you is real, but there are some real edge cases."
+   },
+   {
+    "start": 196,
+    "end": 224,
+    "text": "Authentication, it's still messy. The MCP spec now requires OAuth 2.1, but a lot of community built servers just haven't caught up. So, if you're connecting to anything that needs real credentials, you're going to hit some friction. Server quality varies wildly. Some MCP server responds in 200 milliseconds, and some takes up to 6 seconds. There is no standard. Hence, your agent feels fast or broken, depending on which server you are connected to."
+   },
+   {
+    "start": 223,
+    "end": 252,
+    "text": "And when something breaks, and things will break, debugging is just painful. You are tracing through agent reasoning, then MCP protocol, then tool execution, then auth, then networking. Figuring out which layer failed takes some real engineering time. So, is MCP ready? Yes, for use cases that I just showed you, it's ready. Like internal tools where humans are in the loop and specific workflows. Is it polished enough for a production-ready customer-facing agent?"
+   },
+   {
+    "start": 251,
+    "end": 282,
+    "text": "It's there, but only if you know where your edge cases are. Now, here's why this matters even if you're not an engineer. Before MCP, connecting AI to your tools was expensive. You needed custom code, dedicated developer time, and ongoing maintenance. That's why most founders bought a SaaS that did it for them. MCP brought down that cost to near zero for a huge amount of workflows. The thing I just built on camera right now, in a few minutes, used to be a two-week integration."
+   },
+   {
+    "start": 281,
+    "end": 308,
+    "text": "So, if you are a founder, here's what I would do right now. Pick your single most painful internal workflow. It could be customer support, sales follow-up research, data lookups your team does manually, and wire it with MCP. And keep a human approving every action. That's the play. Not a moonshot, not a full AI product. Just one workflow that saves your team real time. You saw how fast the setup is. The barrier isn't technical anymore."
+   },
+   {
+    "start": 307,
+    "end": 339,
+    "text": "The barrier is knowing this exists and actually trying it. That's MCP. Not a concept, not a buzzword. It's a real protocol that just let me wire an AI to my database and Slack. If this was useful, please hit subscribe. I'm going deep on MCP, AI agents, and agentic coding every week. The kind of stuff where I actually build with it rather than just reading about it. You can also subscribe to my newsletter on week1labs.com, where I write about the latest AI developments every week."
+   },
+   {
+    "start": 338,
+    "end": 341,
+    "text": "See you in the next one. Bye."
+   }
+  ]
+ },
+ {
+  "id": "PxznFJJqrmk",
+  "title": "Answering the most commonly asked questions about AI on the internet",
+  "published": "2026-06-07",
+  "duration": 324,
+  "passages": [
+   {
+    "start": 0,
+    "end": 34,
+    "text": "Hi, I'm Duv. I'm a software engineer and I have been building AI products for the last 10 years now. This is my YouTube channel where I break down what's happening in the AI world currently and how you can leverage it for your business. Today, I'm going to answer some of the most common questions asked about AI on the internet. Can AI handle my Shopify store customer support without me losing brand voice? Yes. The reason most Shopify AI support feels robotic is they built a chatbot on top of a generic LLM with a oneline system prompt that says be friendly."
+   },
+   {
+    "start": 33,
+    "end": 61,
+    "text": "That's not enough. Fran voice has to be encoded the way you would encode it for a new hire. Things like dos and don'ts, edge cases, and escalation rules. This is the setup I would run on my Shopify store today. I would start with claude as the model, an MCP server connected to my Shopify admin API for order lookups and refund actions, and a separate brand voice document that lives on notion or a markdown file in the agent's file system."
+   },
+   {
+    "start": 60,
+    "end": 87,
+    "text": "Your brand voice document will have three sections, 20 examps with a response you would actually write, your specific don'ts, and your escalation triggers. The agent takes real actions. It looks up the order in Shopify, processes the refund through refunds API only if the request is in scope. Then it modifies my shipping address through my draft orders. Then it escalates the rest to you with a one paragraph summary."
+   },
+   {
+    "start": 86,
+    "end": 114,
+    "text": "You can hit up to 95% automation with this. How do I get Claude Code to stop running out of my pro plan limit halfway through a session? Honestly, if you are running Claude Code on a $20 pro plan and you hit limits midsession, you are probably doing one of these two things wrong and both are fixable. First thing, you've got too many MCP servers loaded. Every server takes your context window. Second thing, your prompts are doing too much rediscovery."
+   },
+   {
+    "start": 113,
+    "end": 145,
+    "text": "If your agent is rereading the same files every turn because you didn't write a Claude MD, you're paying for context that you should have cached. If you are still hitting limits after that, look at the /goal command for any task that's going to run for more than 20 terms. Goal sessions are built differently and the agent does its own state management instead of reloading context every time. If you are still hitting limits, then that is because claw code is genuinely your daily driver and then the max plan is worth it."
+   },
+   {
+    "start": 144,
+    "end": 173,
+    "text": "If it's making you money or saving you time, it pays for itself in just a day. Should I build my own agent or just use claw managed agents? If you can describe what your agent does in plain English in under 3 minutes and the work doesn't involve any proprietary data and workflows, then you should be buying. If your agent's value depends on the data you own, workflows nobody else has, or a domain where compliance matters more than speed, then you should be building."
+   },
+   {
+    "start": 172,
+    "end": 198,
+    "text": "Most people think they are building by writing a thin wrapper around an API and call it their product. That's not building. It has to be something that a generic agent can't replicate in 2 weeks. Usually that's data access integrations that only you have or a workflow that's been earned through by years of operating in a single vertical. Claw code skills versus MCP servers. When do I use which?"
+   },
+   {
+    "start": 197,
+    "end": 232,
+    "text": "The short answer is that MCP is how Claude talks to things and skills are how Claude knows to do things. They solve completely different problems. And you should be using both. MCP servers gives the agent the ability to take actions on external systems like reading a database, sending a Slack message, querying an API, or writing to a file system. Skills give the agents the knowledge or its brain how to do a specific kind of task very well with templates, examples, formatting conventions, and step-by-step guidance."
+   },
+   {
+    "start": 231,
+    "end": 259,
+    "text": "What's the simplest way to add an AI agent to my mobile app that can take real actions? Simplest way is to just call in LLM API and let it return a structured data. APIs from Claude, OpenAI or Gemini or any of them depending on your use case. If you need the agent to take actions across multiple services, your back end, a third party API or a database, the right answer is an MCP server running on your back end."
+   },
+   {
+    "start": 258,
+    "end": 289,
+    "text": "The mobile app sends user input to your server. Your server runs an agent that calls MCP tools to do the work. The result then comes back to the app. That separation keeps your mobile app simple and also secured. Should I build a Shopify AI app or use one of the existing ones in the app store? The answer depends on whether AI is the feature or it's the mode. If the AI is a feature that answers customer questions, a product recommener, a review summarizer, you should probably buy."
+   },
+   {
+    "start": 288,
+    "end": 315,
+    "text": "The Shopify store has loads of them already. If the AI is the mode, meaning the value of your app comes from how it uses customer specific data in ways no off-the-shelf tool can build. For example, an app that watches a merchant's order, inventory, and ad spend in real time and then adjusts pricing dynamically. Something that requires deep integration with a merchant specific store, then off-the-shelf tools can't do it well."
+   },
+   {
+    "start": 314,
+    "end": 324,
+    "text": "If this video was helpful, please hit the subscribe button and subscribe to my newsletter on weeklabs.com. See you in the next one."
+   }
+  ]
+ },
+ {
+  "id": "MMqpZsTNV1Q",
+  "title": "I Tested Claude Routines for 72 Hours. It Quietly Replaces Half Your SaaS Stack.",
+  "published": "2026-05-28",
+  "duration": 463,
+  "passages": [
+   {
+    "start": 0,
+    "end": 28,
+    "text": "A few weeks ago, Anthropic shipped a feature that nobody's talking about correctly. It's called routines. Now, what are routines? They are scheduled Claude code workflows running on Anthropic's cloud. They are triggered by time, GitHub events, or an API call. Now, what does this mean? It means your laptop can be closed because they run on the cloud. The internet decided that this was the Zapier killer, but I wasn't sure."
+   },
+   {
+    "start": 27,
+    "end": 57,
+    "text": "So, I spent 72 hours testing it on real workflows like competitor monitoring, PR reviews, and support ticket triage. By hour 12, I hit a wall which everyone trying Claude routines will also face. And by the end, I had a tape more complicated than anything I've seen ever on Twitter. Now, here's what actually happens when you try to run your business on Claude routines. What you have to first understand is routines isn't a new cloud product."
+   },
+   {
+    "start": 56,
+    "end": 83,
+    "text": "It's a feature for Claude code. So, how do you set this up? First, you write your Claude code configuration. Second, your prompt. Third, your connected GitHub repositories. Fourth, your Claude connectors. And then finally, your trigger. Instead of running it locally, you run it on Anthropic's cloud infrastructure. So, your triggers can be something as simple as a scheduled cron, a GitHub pull request, or a direct API call."
+   },
+   {
+    "start": 82,
+    "end": 114,
+    "text": "Now, what surprised me was this isn't a chatbot feature. This is Anthropic quietly becoming a workflow automation platform. Tools like Zapier and n8n and Make exist because real AI didn't exist yet. But now it does, and Anthropic owns the model, the runtime, and the scheduler. That's vertical integration that nobody can match right now. Now, let's test some scenarios. The one thing most business owners are mostly curious about is that when do their competitors change pricing?"
+   },
+   {
+    "start": 113,
+    "end": 142,
+    "text": "The normal way they I set this up is on Zapier. Two schedule scrapers, a webhook, a parser, and a Slack integration. Then end up using at least four tools a minimum. In addition, approximately 40 plus dollars a month as an expense. But with Claude Routines, all you need is just one prompt. So, how would this run? Every morning, Claude Routine will fetch your competitor URLs and we compare pricing to yesterday's snapshot in my repo."
+   },
+   {
+    "start": 141,
+    "end": 168,
+    "text": "And if anything changes, it will post a message to my Slack channel with the exact difference. And I set this up in just 11 minutes. The next morning, I get a Slack ping flagging three pricing changes. One was a false positive from a sale banner. I added one line to the prompt to ignore promotional badges, then reran it. By the third day, I had zero false positives. Now, how much did it cost me?"
+   },
+   {
+    "start": 167,
+    "end": 196,
+    "text": "Just a few cents per run. And it also replaced a Zapier flow that took me 2 hours to build last year. This is the part of the hype that is 100% real. Claude Routines is genuinely better than Zapier, not by little, but by an order of a magnitude. I wanted something which was not stateless. A support ticket triage agent which remembers which tickets it had already seen, which had been escalated, and which were in long-running back and forth."
+   },
+   {
+    "start": 196,
+    "end": 223,
+    "text": "Now, here's where Routine's architecture comes to bite it. Each Routine run starts a brand new Claude Code session. It has zero memory from the last run. And the documentation says it only in one line. So, my first run looked at 50 open tickets, then 2 hours later in the second run, it looked at all 50 again and processed them like it was the first time. This is the architectural trial. Routine isn't an agent."
+   },
+   {
+    "start": 222,
+    "end": 254,
+    "text": "It's a stateless function running on schedule. If you want memory, you will have to build it yourself. Either connect to a database or write to a Notion page or maintain a JSON file. And then gives the prompt to read it at the start of every run and update it at the end. It's a deliberate choice by Anthropic and not a bug. In fact, stateless is cheaper, safer, and more predictable. Largely, this means Routines is not a drop-in replacement for anything that Zapier does."
+   },
+   {
+    "start": 253,
+    "end": 282,
+    "text": "Routines replaces roughly 40% of automation work that's stateless. The other 60% means real engineering on top of it. If you try to skip that engineering, you'll ship a broken automation and then blame it on Claude code. So, here's the actual play that you can steal today. The competitor pricing monitor. Takes 15 minutes to set up. Saves roughly 10 hours a month for someone manually clicking through all the competitors pricing pages."
+   },
+   {
+    "start": 281,
+    "end": 309,
+    "text": "Step one. So, let's open Claude code now. Let's type {slash} schedule. Step two. Use this prompt structure. Fetch the pricing pages from these three URLs. For each page, extract pricing tiers and prices. Compare to the prices stored in folder scratch, competitor prices.json file key."
+   },
+   {
+    "start": 308,
+    "end": 335,
+    "text": "If anything changed, send a Slack message. If anything changes, send a Slack message to competitive intel Slack channel with the exact difference. Update scratch competitors JSON file with the new prices. Ignore promotional banners and one-time sale text."
+   },
+   {
+    "start": 334,
+    "end": 360,
+    "text": "Step three. Set the trigger. Daily, 9:00 p.m. at your time zone. Step four. Run it manually once. Check if the Slack integration fires correctly. That's the entire workflow. No Zapier, no scrapers, and no servers. And because the prompt writes back to the JSON file, you have solved the memory problem for this workflow, which is how every routine needs to be built."
+   },
+   {
+    "start": 359,
+    "end": 390,
+    "text": "Your state lives in your depot, not with Claude. So, what do you actually do with this information? If you are building a SaaS right now, and your workflow includes any of these: scheduled reports, webhook to Slack alerts, daily data pulls, data PRs on these, competitor monitoring, don't build them custom. Write a routine first. If you're already building a startup and paying Zapier and A10 on Make a monthly bill, monitor which of your workflows are actually stateless."
+   },
+   {
+    "start": 389,
+    "end": 421,
+    "text": "Move this to routines and keep the stateful ones for where they are. And if you are a non-technical founder, you need not worry. The Claude code is not much of a barrier than you think. You don't need to be a developer to write a routine. You need to be able to clear prompt that runs on a schedule. Here's my prediction on the record. Zapier's growth will flatten by Q4 2026. Not because Zapier dies, but because the new best automations are not great on Zapier anymore."
+   },
+   {
+    "start": 420,
+    "end": 451,
+    "text": "Routines is not a Zapier killer. It's a Zapier alternative. And that's all you need to know about. If this was useful, please hit subscribe and go in deep on MCP, AI agents, and agentic coding every week. The kind of stuff where I actually build and not just read about it. And if you want a condensed version, I write a free weekly breakdown at WeekOneLabs.com. One email a week that is about the most important AI updates for that week."
+   },
+   {
+    "start": 450,
+    "end": 463,
+    "text": "Filtered for people who actually build things. Link is in the description. Drop a comment. What's the first workflow in your business you would use Claude routines for? See you in the next one."
+   }
+  ]
+ }
+]
